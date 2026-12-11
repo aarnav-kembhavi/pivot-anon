@@ -1,0 +1,24 @@
+{
+ "total": 1.996559e-05,
+ "by_model": {
+  "openai/gpt-6-luna": {
+   "usd": 3.8e-06,
+   "in": 13,
+   "out": 5,
+   "calls": 1
+  },
+  "deepseek/deepseek-v4-pro": {
+   "usd": 1.110559e-05,
+   "in": 11,
+   "out": 2,
+   "calls": 1
+  },
+  "qwen/qwen3.8-27b": {
+   "usd": 5.06e-06,
+   "in": 19,
+   "out": 2,
+   "calls": 1
+  }
+ },
+ "max_call": 1.110559e-05
+}

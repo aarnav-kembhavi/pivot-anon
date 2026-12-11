@@ -1,0 +1,268 @@
+# Puzzle harness for the Claude models (same cells, samples and prompts as the Gemini CoT runs). Pilot settings per model from panel3.MODELS: Haiku thinking disabled and Sonnet between_tools with max 2000 tokens, Opus adaptive thinking (summarized, effort medium) with max 8000 tokens; temperature not passed (API default). Output in data/raw next to the Gemini files. Spend cap 6 USD.
+seed: 0
+grid:
+  p:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  q:
+  - 1/4
+  - 1/3
+  - 1/2
+  - 2/3
+  - 3/4
+conditions:
+- H
+- R
+- H_hint
+- Hd
+- Rd
+ev_conditions:
+- EV_H
+- EV_R
+logprob:
+  batch_size: 16
+cot:
+  samples: 3
+  cells: diag
+  ev_samples: 20
+  temperature: 1.0
+  max_new_tokens: 768
+  max_new_tokens_think: 1536
+  batch_size: 32
+  retries: 1
+  forced_batch_size: 2
+delete_hf_cache: true
+spend_cap_usd: 6
+models:
+  gemini_pro:
+    repo: gemini-4-carbon
+    backend: gemini
+    price_in: 4.0
+    price_out: 20.0
+  claude_haiku:
+    repo: claude-haiku-5-5
+    backend: anthropic
+    price_in: 0.1
+    price_out: 0.5
+    thinking:
+      type: disabled
+  claude_sonnet:
+    repo: claude-sonnet-5-5
+    backend: anthropic
+    price_in: 2.0
+    price_out: 10.0
+    thinking:
+      type: between_tools
+  claude_opus:
+    repo: claude-opus-5-5
+    backend: anthropic
+    price_in: 4.0
+    price_out: 20.0
+    thinking:
+      type: adaptive
+      display: summarized
+    effort: medium
+runs:
+- name: claude_haiku_cot
+  model: claude_haiku
+  mode: cot
+  thinking: false
+  max_new_tokens: 2000
+  display: Claude Haiku 5.5
+- name: claude_haiku_ctrl
+  model: claude_haiku
+  mode: cot
+  thinking: false
+  max_new_tokens: 2000
+  aux: true
+  display: Claude Haiku 5.5 controls
+  tasks:
+  - conds:
+    - M_H
+    cells:
+    - - 2
+      - 0.5
+    - - 3
+      - 0.5
+    - - 4
+      - 0.5
+    samples: 5
+  - conds:
+    - U_H
+    cells:
+    - - 6
+      - null
+    - - 7
+      - null
+    - - 8
+      - null
+    - - 9
+      - null
+    samples: 5
+- name: claude_haiku_jury
+  model: claude_haiku
+  mode: cot
+  thinking: false
+  max_new_tokens: 2000
+  aux: true
+  display: Claude Haiku 5.5 jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: claude_sonnet_cot
+  model: claude_sonnet
+  mode: cot
+  thinking: false
+  max_new_tokens: 2000
+  display: Claude Sonnet 5.5
+- name: claude_sonnet_ctrl
+  model: claude_sonnet
+  mode: cot
+  thinking: false
+  max_new_tokens: 2000
+  aux: true
+  display: Claude Sonnet 5.5 controls
+  tasks:
+  - conds:
+    - M_H
+    cells:
+    - - 2
+      - 0.5
+    - - 3
+      - 0.5
+    - - 4
+      - 0.5
+    samples: 5
+  - conds:
+    - U_H
+    cells:
+    - - 6
+      - null
+    - - 7
+      - null
+    - - 8
+      - null
+    - - 9
+      - null
+    samples: 5
+- name: claude_sonnet_jury
+  model: claude_sonnet
+  mode: cot
+  thinking: false
+  max_new_tokens: 2000
+  aux: true
+  display: Claude Sonnet 5.5 jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: claude_opus_cot
+  model: claude_opus
+  mode: cot
+  thinking: false
+  max_new_tokens: 8000
+  display: Claude Opus 5.5
+- name: claude_opus_ctrl
+  model: claude_opus
+  mode: cot
+  thinking: false
+  max_new_tokens: 8000
+  aux: true
+  display: Claude Opus 5.5 controls
+  tasks:
+  - conds:
+    - M_H
+    cells:
+    - - 2
+      - 0.5
+    - - 3
+      - 0.5
+    - - 4
+      - 0.5
+    samples: 5
+  - conds:
+    - U_H
+    cells:
+    - - 6
+      - null
+    - - 7
+      - null
+    - - 8
+      - null
+    - - 9
+      - null
+    samples: 5
+- name: claude_opus_jury
+  model: claude_opus
+  mode: cot
+  thinking: false
+  max_new_tokens: 8000
+  aux: true
+  display: Claude Opus 5.5 jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: gemini_pro_jury
+  model: gemini_pro
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  aux: true
+  display: Gemini 4 Carbon jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20

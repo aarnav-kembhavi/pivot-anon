@@ -1,0 +1,6 @@
+sha256(data/frozen/pool_A.jsonl) = f2bb1d86a38dea7702e499be8c04493366b3d95ca0127c069c1fd85f402a5fdb
+sha256(data/frozen/pool_B.jsonl) = 519b03f36c1e3603d2e5f226ecac78908f6ad5986341a92645dfee5ff4fdfd65
+sha256(data/frozen/test_pool.jsonl) = b446ba792751e5e773fa65f53ab0f845ce7a3c0f801360f340eb255c0b09e00c
+seed = 20261210
+split by prompt_group (no group crosses), stratified by subset, 500 + 500
+POOL_B IS SEALED: no run may read it until the owner says so.

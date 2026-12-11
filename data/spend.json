@@ -1,0 +1,18 @@
+{
+ "total": 15.4,
+ "by_model": {
+  "gemini-3.8-flash": {
+   "usd": 2.45,
+   "in": 159738,
+   "out": 572048,
+   "calls": 656
+  },
+  "gemini-4-carbon": {
+   "usd": 12.95,
+   "in": 179423,
+   "out": 390370,
+   "calls": 964
+  }
+ },
+ "note": "Corrected by hand after the duplicate driver incident: recorded total was 10.79 (lost updates). Estimated from record counts x mean per call cost plus pilots: flash 656 calls, carbon 964 calls."
+}

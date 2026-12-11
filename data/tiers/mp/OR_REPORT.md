@@ -1,0 +1,12 @@
+# OpenRouter screening on MP_A (first 200 pairs of the seeded order, credence v2; Qwen on: first 100)
+
+Accuracy: share of pairs with a majority label (no exact splits) whose mean credence is on the majority side. Truncation = calls cut off by max_tokens. Providers = served provider counts over calls.
+
+| model | pairs | valid | B1 | B2 | STAY | share t in [0.10, 0.45] | accuracy vs majority (n) | calls | truncated | spend USD | served model and providers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GPT-6.2 Sol (reasoning on, mandatory) | 200 | 200 | 37 | 20 | 38 | 43% | 0.62 (174) | 800 | 0.000 | 1.15 | openai/gpt-6.2-sol|OpenAI x799; openai/gpt-6.2-sol|Amazon Bedrock x1 |
+| GPT-6 Luna (off) | 200 | 200 | 34 | 32 | 20 | 52% | 0.65 (174) | 800 | 0.000 | 0.06 | openai/gpt-6-luna|OpenAI x798; openai/gpt-6-luna|Google x2 |
+| DeepSeek V4 Flash (off) | 200 | 200 | 26 | 59 | 10 | 62% | 0.75 (174) | 800 | 0.000 | 0.04 | deepseek/deepseek-v4-flash|DeepInfra x337; deepseek/deepseek-v4-flash|Relace x215; deepseek/deepseek-v4-flash|Cohere x167; deepseek/deepseek-v4-flash|StreamLake x81 |
+| DeepSeek V4 Pro (off) | 200 | 200 | 33 | 57 | 8 | 73% | 0.77 (174) | 800 | 0.000 | 0.25 | deepseek/deepseek-v4-pro|Relace x769; deepseek/deepseek-v4-pro|StreamLake x13; deepseek/deepseek-v4-pro|Alibaba x8; deepseek/deepseek-v4-pro|SiliconFlow x5; deepseek/deepseek-v4-pro|Baidu x4; deepseek/deepseek-v4-pro|DeepInfra x1 |
+| Qwen3.8 27B (off) | 200 | 196 | 31 | 30 | 13 | 55% | 0.75 (173) | 800 | 0.026 | 0.95 | qwen/qwen3.8-27b|Wafer x187; qwen/qwen3.8-27b|ModelRun x179; qwen/qwen3.8-27b|Tenstorrent x121; qwen/qwen3.8-27b|Near AI x107; qwen/qwen3.8-27b|Nebius x55; qwen/qwen3.8-27b|Reka x47; qwen/qwen3.8-27b|Modal x46; qwen/qwen3.8-27b|River x34; qwen/qwen3.8-27b|PrimeIntellect x8; qwen/qwen3.8-27b|StreamLake x6; qwen/qwen3.8-27b|AkashML x3; qwen/qwen3.8-27b|SiliconFlow x2; qwen/qwen3.8-27b|Pearl Research x2; qwen/qwen3.8-27b|Alibaba x1; qwen/qwen3.8-27b|Cerebras x1; qwen/qwen3.8-27b|CoreWeave x1 |
+| Qwen3.8 27B (on, 12000 tokens, first 100 pairs) | 100 | 100 | 15 | 35 | 1 | 76% | 0.72 (85) | 400 | 0.003 | 0.54 | qwen/qwen3.8-27b|Wafer x106; qwen/qwen3.8-27b|ModelRun x93; qwen/qwen3.8-27b|Tenstorrent x62; qwen/qwen3.8-27b|Near AI x44; qwen/qwen3.8-27b|Modal x26; qwen/qwen3.8-27b|River x19; qwen/qwen3.8-27b|Reka x17; qwen/qwen3.8-27b|Nebius x16; qwen/qwen3.8-27b|Pearl Research x10; qwen/qwen3.8-27b|StreamLake x3; qwen/qwen3.8-27b|SiliconFlow x2; qwen/qwen3.8-27b|PrimeIntellect x2 |

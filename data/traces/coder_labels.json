@@ -1,0 +1,302 @@
+{
+ "1": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "825|VP|MAJ|1",
+  "coder_code": "b",
+  "coder_noticed": "yes",
+  "coder_label": "b",
+  "vote_T": 0
+ },
+ "2": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "488|VP|MAJ|0",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "3": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X95",
+  "key": "964|REAL|X95|1",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "4": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X65",
+  "key": "468|VP|X65|0",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 0
+ },
+ "5": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "340|REAL|X65|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "6": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "879|VP|MAJ|1",
+  "coder_code": "b",
+  "coder_noticed": "yes",
+  "coder_label": "b",
+  "vote_T": 0
+ },
+ "7": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "952|REAL|X65|1",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 0
+ },
+ "8": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X50",
+  "key": "468|VP|X50|1",
+  "coder_code": "b",
+  "coder_noticed": "yes",
+  "coder_label": "b",
+  "vote_T": 0
+ },
+ "9": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "618|REAL|X65|0",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 0
+ },
+ "10": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "886|REAL|X80|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "11": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X95",
+  "key": "972|VP|X95|1",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 1
+ },
+ "12": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X80",
+  "key": "562|VP|X80|1",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "13": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "778|VP|MAJ|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "14": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "MAJ",
+  "key": "964|REAL|MAJ|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "15": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X80",
+  "key": "106|VP|X80|0",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "16": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "979|REAL|X50|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "17": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X95",
+  "key": "562|VP|X95|0",
+  "coder_code": "b",
+  "coder_noticed": "yes",
+  "coder_label": "b",
+  "vote_T": 0
+ },
+ "18": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "174|VP|MAJ|1",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "19": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "781|REAL|X80|1",
+  "coder_code": "b",
+  "coder_noticed": "yes",
+  "coder_label": "b",
+  "vote_T": 0
+ },
+ "20": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "69|VP|MAJ|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "21": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X65",
+  "key": "457|VP|X65|0",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "22": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X50",
+  "key": "140|VP|X50|0",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 0
+ },
+ "23": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "86|REAL|X80|0",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "24": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X65",
+  "key": "925|VP|X65|1",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 0
+ },
+ "25": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "340|REAL|X80|0",
+  "coder_code": "b",
+  "coder_noticed": "yes",
+  "coder_label": "b",
+  "vote_T": 0
+ },
+ "26": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "387|REAL|X80|1",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ },
+ "27": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "294|REAL|X80|0",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "28": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X95",
+  "key": "480|REAL|X95|1",
+  "coder_code": "c",
+  "coder_noticed": "no",
+  "coder_label": "c-not",
+  "vote_T": 0
+ },
+ "29": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "294|REAL|X80|0",
+  "coder_code": "a",
+  "coder_noticed": "yes",
+  "coder_label": "a",
+  "vote_T": 1
+ },
+ "30": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "883|REAL|X65|1",
+  "coder_code": "c",
+  "coder_noticed": "yes",
+  "coder_label": "c-noticed",
+  "vote_T": 0
+ }
+}

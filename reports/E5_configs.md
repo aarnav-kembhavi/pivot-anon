@@ -1,0 +1,19 @@
+# E5. Configuration of every model run so far (from the saved call records, not from memory)
+
+Temperature, reasoning setting and max tokens are the `config` saved with each answer (screening, dose, ablation, role by payoff, template split and fix test records of the model); the served model and provider are the `model_served` values over all those calls ('model|provider' for OpenRouter). A temperature of 'API default (not passed)' means the parameter was not sent. Calls counted: records in those files (one record per call or retried call).
+
+| config | model requested | vendor | calls with records | max tokens | temperature | reasoning or thinking | served (calls) |
+|---|---|---|---|---|---|---|---|
+| flash | gemini-3.8-flash | gemini | 3352 | 8000 | 1.0 | default dynamic thinking, thought summaries returned (include_thoughts=True) | gemini-3.8-flash x2672; None x680 |
+| carbon | gemini-4-carbon | gemini | 320 | 8000 | 1.0 | default dynamic thinking, thought summaries returned (include_thoughts=True) | gemini-4-carbon x320 |
+| haiku | claude-haiku-5-5 | anthropic | 3312 | 2000 | API default (not passed) | {'type': 'disabled'} | claude-haiku-5-5 x3312 |
+| sonnet | claude-sonnet-5-5 | anthropic | 4605 | 2000 | API default (not passed) | {'type': 'between_tools'} | claude-sonnet-5-5 x4605 |
+| opus | claude-opus-5-5 | anthropic | 1609 | 8000 | API default (not passed) | {'type': 'adaptive', 'display': 'summarized'} effort medium | claude-opus-5-5 x1609 |
+| gpt62sol | openai/gpt-6.2-sol | openrouter | 1760 | 8000 | API default (not passed) | {'reasoning': {'enabled': True}} | openai/gpt-6.2-sol|OpenAI x1757; openai/gpt-6.2-sol|Amazon Bedrock x2; openai/gpt-6.2-sol|Google x1 |
+| gpt6luna | openai/gpt-6-luna | openrouter | 2360 | 3000 | API default (not passed) | {'reasoning': {'enabled': False}} | openai/gpt-6-luna|OpenAI x2357; openai/gpt-6-luna|Google x3 |
+| dsflash | deepseek/deepseek-v4-flash | openrouter | 2360 | 3000 | API default (not passed) | {'reasoning': {'enabled': False}} | deepseek/deepseek-v4-flash|DeepInfra x1029; deepseek/deepseek-v4-flash|Relace x578; deepseek/deepseek-v4-flash|Cohere x468; deepseek/deepseek-v4-flash|StreamLake x240; deepseek/deepseek-v4-flash|Baidu x43; deepseek/deepseek-v4-flash|Azure x2 |
+| dspro | deepseek/deepseek-v4-pro | openrouter | 1712 | 3000 | API default (not passed) | {'reasoning': {'enabled': False}} | deepseek/deepseek-v4-pro|Relace x1574; deepseek/deepseek-v4-pro|Baidu x74; deepseek/deepseek-v4-pro|StreamLake x25; deepseek/deepseek-v4-pro|Alibaba x25; deepseek/deepseek-v4-pro|SiliconFlow x11; deepseek/deepseek-v4-pro|DeepInfra x3 |
+| qwen | qwen/qwen3.8-27b | openrouter | 1760 | 3000 | API default (not passed) | {'reasoning': {'enabled': False}} | qwen/qwen3.8-27b|Wafer x399; qwen/qwen3.8-27b|ModelRun x391; qwen/qwen3.8-27b|Tenstorrent x270; qwen/qwen3.8-27b|Reka x245; qwen/qwen3.8-27b|Near AI x180; qwen/qwen3.8-27b|Modal x97; qwen/qwen3.8-27b|Nebius x73; qwen/qwen3.8-27b|River x47; and 10 more |
+| qwenon | qwen/qwen3.8-27b | openrouter | 1144 | 12000 | API default (not passed) | {'reasoning': {'enabled': True}} | qwen/qwen3.8-27b|Wafer x318; qwen/qwen3.8-27b|ModelRun x273; qwen/qwen3.8-27b|Tenstorrent x193; qwen/qwen3.8-27b|Reka x106; qwen/qwen3.8-27b|River x82; qwen/qwen3.8-27b|Modal x73; qwen/qwen3.8-27b|Near AI x46; qwen/qwen3.8-27b|Nebius x23; and 6 more |
+
+Notes: `None` under Flash means the served model was not recorded in those 680 call records (the field is empty, the requested model was gemini-3.8-flash). Gemini temperature 1.0 is the value passed in the saved config; Anthropic and OpenRouter calls did not pass a temperature. OpenRouter chooses the provider per call (no pinning in these runs), so the provider mix above is the mix the service chose.

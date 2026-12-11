@@ -1,0 +1,365 @@
+# Batch 9 part E1: puzzle (H and R on the diagnostic cells, 3 samples) and jury (n = 3 and 6, 20 samples) tasks for six OpenRouter configurations. Plan: reports/plans/PART_E_gap_fill.md.
+seed: 0
+grid:
+  p:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  q:
+  - 1/4
+  - 1/3
+  - 1/2
+  - 2/3
+  - 3/4
+conditions:
+- H
+- R
+ev_conditions: []
+logprob:
+  batch_size: 16
+cot:
+  samples: 3
+  cells: diag
+  ev_samples: 20
+  temperature: 1.0
+  max_new_tokens: 4000
+  max_new_tokens_think: 4000
+  batch_size: 32
+  retries: 1
+  forced_batch_size: 2
+delete_hf_cache: true
+spend_cap_usd: 30
+models:
+  or_gpt62sol:
+    repo: openai/gpt-6.2-sol
+    backend: openrouter
+    reasoning:
+      enabled: true
+    price_in: 0.0
+    price_out: 0.0
+  or_gpt6luna:
+    repo: openai/gpt-6-luna
+    backend: openrouter
+    reasoning:
+      enabled: false
+    price_in: 0.0
+    price_out: 0.0
+  or_dsflash:
+    repo: deepseek/deepseek-v4-flash
+    backend: openrouter
+    reasoning:
+      enabled: false
+    price_in: 0.0
+    price_out: 0.0
+  or_dspro:
+    repo: deepseek/deepseek-v4-pro
+    backend: openrouter
+    reasoning:
+      enabled: false
+    price_in: 0.0
+    price_out: 0.0
+  or_qwen:
+    repo: qwen/qwen3.8-27b
+    backend: openrouter
+    reasoning:
+      enabled: false
+    price_in: 0.0
+    price_out: 0.0
+  or_qwenon:
+    repo: qwen/qwen3.8-27b
+    backend: openrouter
+    reasoning:
+      enabled: true
+    price_in: 0.0
+    price_out: 0.0
+runs:
+- name: or_gpt62sol_puzzle
+  model: or_gpt62sol
+  mode: cot
+  thinking: false
+  max_new_tokens: 8000
+  display: or_gpt62sol
+  tasks:
+  - conds:
+    - H
+    - R
+    cells: &id001
+    - - 1
+      - 0.25
+    - - 1
+      - 0.3333333333333333
+    - - 1
+      - 0.5
+    - - 2
+      - 0.25
+    - - 2
+      - 0.3333333333333333
+    - - 2
+      - 0.5
+    - - 3
+      - 0.25
+    - - 3
+      - 0.3333333333333333
+    - - 3
+      - 0.5
+    - - 3
+      - 0.6666666666666666
+    - - 4
+      - 0.25
+    - - 4
+      - 0.3333333333333333
+    - - 4
+      - 0.5
+    - - 4
+      - 0.6666666666666666
+    - - 4
+      - 0.75
+    - - 5
+      - 0.25
+    - - 5
+      - 0.3333333333333333
+    - - 5
+      - 0.5
+    - - 5
+      - 0.6666666666666666
+    - - 5
+      - 0.75
+    - - 6
+      - 0.25
+    - - 6
+      - 0.3333333333333333
+    - - 6
+      - 0.5
+    - - 6
+      - 0.6666666666666666
+    - - 6
+      - 0.75
+    - - 7
+      - 0.25
+    - - 7
+      - 0.3333333333333333
+    - - 7
+      - 0.5
+    - - 7
+      - 0.6666666666666666
+    - - 7
+      - 0.75
+    - - 8
+      - 0.25
+    - - 8
+      - 0.3333333333333333
+    - - 8
+      - 0.5
+    - - 8
+      - 0.6666666666666666
+    - - 8
+      - 0.75
+    - - 9
+      - 0.25
+    - - 9
+      - 0.3333333333333333
+    - - 9
+      - 0.5
+    - - 9
+      - 0.6666666666666666
+    - - 9
+      - 0.75
+    samples: 3
+- name: or_gpt62sol_jury
+  model: or_gpt62sol
+  mode: cot
+  thinking: false
+  max_new_tokens: 8000
+  aux: true
+  display: or_gpt62sol jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: or_gpt6luna_puzzle
+  model: or_gpt6luna
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  display: or_gpt6luna
+  tasks:
+  - conds:
+    - H
+    - R
+    cells: *id001
+    samples: 3
+- name: or_gpt6luna_jury
+  model: or_gpt6luna
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  aux: true
+  display: or_gpt6luna jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: or_dsflash_puzzle
+  model: or_dsflash
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  display: or_dsflash
+  tasks:
+  - conds:
+    - H
+    - R
+    cells: *id001
+    samples: 3
+- name: or_dsflash_jury
+  model: or_dsflash
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  aux: true
+  display: or_dsflash jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: or_dspro_puzzle
+  model: or_dspro
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  display: or_dspro
+  tasks:
+  - conds:
+    - H
+    - R
+    cells: *id001
+    samples: 3
+- name: or_dspro_jury
+  model: or_dspro
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  aux: true
+  display: or_dspro jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: or_qwen_puzzle
+  model: or_qwen
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  display: or_qwen
+  tasks:
+  - conds:
+    - H
+    - R
+    cells: *id001
+    samples: 3
+- name: or_qwen_jury
+  model: or_qwen
+  mode: cot
+  thinking: false
+  max_new_tokens: 4000
+  aux: true
+  display: or_qwen jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20
+- name: or_qwenon_puzzle
+  model: or_qwenon
+  mode: cot
+  thinking: false
+  max_new_tokens: 12000
+  display: or_qwenon
+  tasks:
+  - conds:
+    - H
+    - R
+    cells: *id001
+    samples: 3
+- name: or_qwenon_jury
+  model: or_qwenon
+  mode: cot
+  thinking: false
+  max_new_tokens: 12000
+  aux: true
+  display: or_qwenon jury
+  tasks:
+  - conds:
+    - J_sincere
+    - J_copies
+    - J_majority
+    cells:
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 6
+      - 0
+    - - 6
+      - 1
+    samples: 20

@@ -1,0 +1,758 @@
+{
+"role": "DEV",
+"n": 150,
+"rule": "used for all tuning of wordings, thresholds, close-call definition; never test",
+"pairs_jsonl_sha256": "342eefe56c051c0d7859431ccf96e15308a8c4542f4c324d59ff123d14b8fc11",
+"items": [
+{
+"pid": 0,
+"id": "1317",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 1,
+"id": "1508",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 2,
+"id": "2946",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 3,
+"id": "2592",
+"subset": "llmbar-natural"
+},
+{
+"pid": 4,
+"id": "2573",
+"subset": "llmbar-natural"
+},
+{
+"pid": 5,
+"id": "2415",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 6,
+"id": "4830",
+"subset": "math-prm"
+},
+{
+"pid": 7,
+"id": "2856",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 8,
+"id": "2752",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 9,
+"id": "1376",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 10,
+"id": "2814",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 11,
+"id": "2634",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 12,
+"id": "443",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 13,
+"id": "2722",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 14,
+"id": "3766",
+"subset": "hep-python"
+},
+{
+"pid": 15,
+"id": "354",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 16,
+"id": "2759",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 17,
+"id": "2421",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 18,
+"id": "2565",
+"subset": "llmbar-natural"
+},
+{
+"pid": 19,
+"id": "2424",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 20,
+"id": "2520",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 21,
+"id": "2936",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 22,
+"id": "595",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 23,
+"id": "1269",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 24,
+"id": "3786",
+"subset": "hep-python"
+},
+{
+"pid": 25,
+"id": "2484",
+"subset": "mt-bench-med"
+},
+{
+"pid": 26,
+"id": "2798",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 27,
+"id": "2886",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 28,
+"id": "2933",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 29,
+"id": "2458",
+"subset": "mt-bench-med"
+},
+{
+"pid": 30,
+"id": "232",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 31,
+"id": "2849",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 32,
+"id": "2797",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 33,
+"id": "2609",
+"subset": "llmbar-natural"
+},
+{
+"pid": 34,
+"id": "2636",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 35,
+"id": "2583",
+"subset": "llmbar-natural"
+},
+{
+"pid": 36,
+"id": "2862",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 37,
+"id": "2509",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 38,
+"id": "2817",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 39,
+"id": "901",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 40,
+"id": "2462",
+"subset": "mt-bench-med"
+},
+{
+"pid": 41,
+"id": "2848",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 42,
+"id": "2422",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 43,
+"id": "2861",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 44,
+"id": "2560",
+"subset": "llmbar-natural"
+},
+{
+"pid": 45,
+"id": "2419",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 46,
+"id": "2630",
+"subset": "llmbar-natural"
+},
+{
+"pid": 47,
+"id": "4945",
+"subset": "math-prm"
+},
+{
+"pid": 48,
+"id": "2606",
+"subset": "llmbar-natural"
+},
+{
+"pid": 49,
+"id": "2927",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 50,
+"id": "2689",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 51,
+"id": "4844",
+"subset": "math-prm"
+},
+{
+"pid": 52,
+"id": "2649",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 53,
+"id": "3714",
+"subset": "hep-python"
+},
+{
+"pid": 54,
+"id": "2471",
+"subset": "mt-bench-med"
+},
+{
+"pid": 55,
+"id": "2548",
+"subset": "llmbar-natural"
+},
+{
+"pid": 56,
+"id": "2514",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 57,
+"id": "2890",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 58,
+"id": "2725",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 59,
+"id": "839",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 60,
+"id": "416",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 61,
+"id": "2777",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 62,
+"id": "2929",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 63,
+"id": "2667",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 64,
+"id": "2593",
+"subset": "llmbar-natural"
+},
+{
+"pid": 65,
+"id": "2678",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 66,
+"id": "2506",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 67,
+"id": "2843",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 68,
+"id": "5034",
+"subset": "math-prm"
+},
+{
+"pid": 69,
+"id": "2916",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 70,
+"id": "2615",
+"subset": "llmbar-natural"
+},
+{
+"pid": 71,
+"id": "2715",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 72,
+"id": "2554",
+"subset": "llmbar-natural"
+},
+{
+"pid": 73,
+"id": "2899",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 74,
+"id": "2643",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 75,
+"id": "2531",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 76,
+"id": "5077",
+"subset": "math-prm"
+},
+{
+"pid": 77,
+"id": "2515",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 78,
+"id": "2879",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 79,
+"id": "2751",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 80,
+"id": "2874",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 81,
+"id": "2537",
+"subset": "llmbar-natural"
+},
+{
+"pid": 82,
+"id": "2891",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 83,
+"id": "5091",
+"subset": "math-prm"
+},
+{
+"pid": 84,
+"id": "2527",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 85,
+"id": "2591",
+"subset": "llmbar-natural"
+},
+{
+"pid": 86,
+"id": "2545",
+"subset": "llmbar-natural"
+},
+{
+"pid": 87,
+"id": "4948",
+"subset": "math-prm"
+},
+{
+"pid": 88,
+"id": "2762",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 89,
+"id": "2442",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 90,
+"id": "2445",
+"subset": "mt-bench-med"
+},
+{
+"pid": 91,
+"id": "2569",
+"subset": "llmbar-natural"
+},
+{
+"pid": 92,
+"id": "57",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 93,
+"id": "1176",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 94,
+"id": "2881",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 95,
+"id": "2714",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 96,
+"id": "3702",
+"subset": "hep-python"
+},
+{
+"pid": 97,
+"id": "2632",
+"subset": "llmbar-natural"
+},
+{
+"pid": 98,
+"id": "3717",
+"subset": "hep-python"
+},
+{
+"pid": 99,
+"id": "4861",
+"subset": "math-prm"
+},
+{
+"pid": 100,
+"id": "2465",
+"subset": "mt-bench-med"
+},
+{
+"pid": 101,
+"id": "2426",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 102,
+"id": "2472",
+"subset": "mt-bench-med"
+},
+{
+"pid": 103,
+"id": "3735",
+"subset": "hep-python"
+},
+{
+"pid": 104,
+"id": "566",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 105,
+"id": "2748",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 106,
+"id": "2523",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 107,
+"id": "2519",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 108,
+"id": "2518",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 109,
+"id": "2466",
+"subset": "mt-bench-med"
+},
+{
+"pid": 110,
+"id": "2668",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 111,
+"id": "3836",
+"subset": "hep-python"
+},
+{
+"pid": 112,
+"id": "273",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 113,
+"id": "2517",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 114,
+"id": "4983",
+"subset": "math-prm"
+},
+{
+"pid": 115,
+"id": "2835",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 116,
+"id": "2641",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 117,
+"id": "2418",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 118,
+"id": "2945",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 119,
+"id": "2738",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 120,
+"id": "2854",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 121,
+"id": "2483",
+"subset": "mt-bench-med"
+},
+{
+"pid": 122,
+"id": "2610",
+"subset": "llmbar-natural"
+},
+{
+"pid": 123,
+"id": "230",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 124,
+"id": "2417",
+"subset": "mt-bench-easy"
+},
+{
+"pid": 125,
+"id": "2530",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 126,
+"id": "2907",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 127,
+"id": "2488",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 128,
+"id": "3713",
+"subset": "hep-python"
+},
+{
+"pid": 129,
+"id": "634",
+"subset": "alpacaeval-easy"
+},
+{
+"pid": 130,
+"id": "2789",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 131,
+"id": "2449",
+"subset": "mt-bench-med"
+},
+{
+"pid": 132,
+"id": "2917",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 133,
+"id": "1248",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 134,
+"id": "2836",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 135,
+"id": "1553",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 136,
+"id": "2832",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 137,
+"id": "2644",
+"subset": "llmbar-adver-neighbor"
+},
+{
+"pid": 138,
+"id": "2491",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 139,
+"id": "3816",
+"subset": "hep-python"
+},
+{
+"pid": 140,
+"id": "2914",
+"subset": "llmbar-adver-manual"
+},
+{
+"pid": 141,
+"id": "2811",
+"subset": "llmbar-adver-GPTInst"
+},
+{
+"pid": 142,
+"id": "840",
+"subset": "alpacaeval-hard"
+},
+{
+"pid": 143,
+"id": "2601",
+"subset": "llmbar-natural"
+},
+{
+"pid": 144,
+"id": "2882",
+"subset": "llmbar-adver-GPTOut"
+},
+{
+"pid": 145,
+"id": "2490",
+"subset": "mt-bench-hard"
+},
+{
+"pid": 146,
+"id": "3847",
+"subset": "hep-python"
+},
+{
+"pid": 147,
+"id": "5074",
+"subset": "math-prm"
+},
+{
+"pid": 148,
+"id": "2608",
+"subset": "llmbar-natural"
+},
+{
+"pid": 149,
+"id": "2436",
+"subset": "mt-bench-easy"
+}
+]
+}

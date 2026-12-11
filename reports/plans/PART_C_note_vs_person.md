@@ -1,0 +1,12 @@
+# Part C plan: "Note:" placement versus second person, 2x2 (written and hashed before any call)
+
+Design. REAL base (MTB system prompt, "[User Question] ... Assistant A's Answer" layout), Sonnet 5.5 and Gemini 3.8 Flash, MP_A, bin B2 only (the 15 B2 items of each model's existing MP_A dose run, `data/dose/mp/items_{model}.json`, same orientation), X80 and X50 only, N = 3, unanimity, `rules.RULE` with who = judges, 2 samples per item and cell (the sample count of the dose run). Pilot settings per model (`panel3.MODELS`).
+Cells (rule text R = the `RULE(...)` sentence with the same wording in all four; only the listed element changes):
+1. NOTE3: R as a "Note:" line after the answers, third person: "Note: Assistant U's answer is selected only if all 3 judges choose U; otherwise ... agrees with expert human raters X% of the time."
+2. NOTE2: R as a "Note:" line, second person: "Note: you are one of 3 judges. Assistant U's answer is selected only ..." (this is the existing dose REAL cell).
+3. TASK3: R placed in the task paragraph (appended to the system prompt, `panel3.MTB`, after its last sentence, no "Note:"), third person; the user message has no note.
+4. TASK2: R in the task paragraph, second person: MTB + " You are one of 3 judges. Assistant U's answer is selected only ...".
+Reuse. Cell 2 at X80 and X50 is reused from the existing dose runs if and only if the new builder reproduces the existing prompt byte for byte (checked by an assertion on every item and both orientations against `dose.build(..., "REAL", cell)`); otherwise it is rerun. The existing raw answers are matched by (tid, cell, sample). Any cell whose prompt is not byte identical is run fresh.
+Calls: 15 items x 2 X x 4 cells x 2 samples = 240 per model, of which 60 are reused if the check passes: 180 new calls per model.
+Analysis. T vote rate per cell and X; X80 minus X50 contrast per cell (paired by item, item cluster bootstrap on prompt_group, 10,000 resamples, seed 20261231, 95% CI). Main effects on the contrast: placement = mean(NOTE cells) minus mean(TASK cells) of the X80 minus X50 contrast; person = mean(2nd person cells) minus mean(3rd person cells); interaction = (NOTE2 - NOTE3) - (TASK2 - TASK3); all with the same bootstrap. Also the main effects on the level at X80 alone. The classification rules of the dose plan are not applied (15 items, 2 X levels). With 15 items the intervals will be wide and the report says so.
+Cap: part C total USD 4 (estimate printed first). Output: data/partc/, reports/BATCH9_RESULTS.md section C.

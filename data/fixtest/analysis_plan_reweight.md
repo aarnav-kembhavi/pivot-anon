@@ -1,0 +1,10 @@
+# Fix test addendum: base rate control (no API; written and hashed before the computation; plan hash of the main plan b19ac017...)
+
+Why. The unanimity response U was assigned at random, and it is the human majority on 83 of the 150 items (0.553). Under the unanimity rule the panel defaults to the other response, so a change in the number of U votes shifts accuracy up on items where U is the human majority and down on items where it is not, and the net depends on the mix. This addendum separates the two groups and reweights them to 50/50. No new calls; the data are the same votes as in data/fixtest/RESULTS.md.
+
+(i) Separate reports. For the 83 items with U = human majority (group M) and the 67 with U not the human majority (group N), per model and arm the share voting U and the accuracy of individual votes; and per group the panel accuracies (a), (b), (c), their mean over the 10 triples and (b) minus (a), (c) minus (a).
+(ii) Reweighting. Each statistic is the equal weight average of the group means, 0.5 x (mean over group M items) + 0.5 x (mean over group N items), over the items available for that statistic. Recomputed: (b) minus (a) and (c) minus (a) per triple and the mean over triples, and individual vote accuracy per model and arm with the P minus S difference. Paired cluster bootstrap on prompt_group, 10,000 resamples, seed 20261228, with the group means recomputed in each resample, 95 percent percentile intervals.
+(iii) Prediction. Proposition 1's predicted (b) minus (a) exactly as in the main plan (sum over the three focal models of mean of 1[band and O] x (2 x [U is the human majority] - 1)), but with the same equal weight average over the two groups, next to the reweighted realised focal-only change and the reweighted realised (b) minus (a).
+Reading. "How much of the +0.047 survives" is the reweighted mean over triples of (b) minus (a) with its interval; it survives if the interval stays above 0.
+
+Output: data/fixtest/RESULTS_REWEIGHT.md, script fixtest_reweight.py.

@@ -1,0 +1,242 @@
+{
+ "1": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X80",
+  "key": "69|VP|X80|1"
+ },
+ "2": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X50",
+  "key": "850|VP|X50|0"
+ },
+ "3": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "886|VP|MAJ|1"
+ },
+ "4": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "302|REAL|X50|1"
+ },
+ "5": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X50",
+  "key": "972|VP|X50|1"
+ },
+ "6": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "778|VP|MAJ|0"
+ },
+ "7": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X95",
+  "key": "302|REAL|X95|0"
+ },
+ "8": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "480|REAL|X50|0"
+ },
+ "9": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "468|REAL|X50|1"
+ },
+ "10": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "497|REAL|X50|1"
+ },
+ "11": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "618|REAL|X80|1"
+ },
+ "12": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X80",
+  "key": "135|VP|X80|1"
+ },
+ "13": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "MAJ",
+  "key": "549|REAL|MAJ|0"
+ },
+ "14": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "124|VP|MAJ|0"
+ },
+ "15": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "MAJ",
+  "key": "457|REAL|MAJ|1"
+ },
+ "16": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "780|REAL|X50|1"
+ },
+ "17": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "332|REAL|X80|0"
+ },
+ "18": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X80",
+  "key": "952|REAL|X80|1"
+ },
+ "19": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X50",
+  "key": "618|VP|X50|1"
+ },
+ "20": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X95",
+  "key": "819|VP|X95|0"
+ },
+ "21": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "124|REAL|X65|0"
+ },
+ "22": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X65",
+  "key": "883|VP|X65|1"
+ },
+ "23": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X50",
+  "key": "294|VP|X50|1"
+ },
+ "24": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "302|VP|MAJ|0"
+ },
+ "25": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "190|REAL|X65|1"
+ },
+ "26": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "641|REAL|X50|1"
+ },
+ "27": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "340|REAL|X50|0"
+ },
+ "28": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "208|VP|MAJ|1"
+ },
+ "29": {
+  "model": "haiku",
+  "base": "VP",
+  "cell": "X65",
+  "key": "367|VP|X65|1"
+ },
+ "30": {
+  "model": "haiku",
+  "base": "REAL",
+  "cell": "X95",
+  "key": "294|REAL|X95|0"
+ },
+ "31": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X65",
+  "key": "135|VP|X65|1"
+ },
+ "32": {
+  "model": "sonnet",
+  "base": "REAL",
+  "cell": "X50",
+  "key": "174|REAL|X50|1"
+ },
+ "33": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "X95",
+  "key": "302|VP|X95|0"
+ },
+ "34": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X65",
+  "key": "488|REAL|X65|0"
+ },
+ "35": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "X95",
+  "key": "618|REAL|X95|0"
+ },
+ "36": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X95",
+  "key": "778|VP|X95|1"
+ },
+ "37": {
+  "model": "opus",
+  "base": "REAL",
+  "cell": "MAJ",
+  "key": "781|REAL|MAJ|1"
+ },
+ "38": {
+  "model": "opus",
+  "base": "VP",
+  "cell": "MAJ",
+  "key": "964|VP|MAJ|0"
+ },
+ "39": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X95",
+  "key": "952|VP|X95|0"
+ },
+ "40": {
+  "model": "sonnet",
+  "base": "VP",
+  "cell": "X80",
+  "key": "780|VP|X80|0"
+ }
+}

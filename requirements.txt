@@ -1,0 +1,10 @@
+# Versions used for the reported runs (Python 3.12). Only the analysis scripts need numpy, pandas, scipy, pyyaml and matplotlib.
+numpy==1.26.4
+pandas==3.0.1
+scipy==1.14.1
+matplotlib==3.8.4
+pyyaml
+pytest
+anthropic==0.109.1   # Claude calls
+google-genai         # Gemini calls
+# torch and transformers are needed only for the open-weight log-probability pilot (kaggle_run.py without --api)

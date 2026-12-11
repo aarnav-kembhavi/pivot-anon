@@ -1,0 +1,69 @@
+# Pivotality Is Evidence, pilot config. Everything the run does is set here.
+seed: 0
+
+# Paper grid (Esponda and Vespa 2014, online appendix): 9 values of p times 5 values of q = 45 cells.
+grid:
+  p: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  q: ["1/4", "1/3", "1/2", "2/3", "3/4"]
+
+conditions: [H, R, H_hint, Hd, Rd]
+ev_conditions: [EV_H, EV_R]   # anchor item, one cell (7 red, 3 blue)
+
+logprob:
+  batch_size: 16
+
+cot:
+  samples: 3                  # shrunk from 5 so run B fits in about 2 GPU hours
+  cells: diag                 # diagnostic cells only (40 of 45); use 'all' for the full grid
+  ev_samples: 20
+  temperature: 1.0
+  max_new_tokens: 768
+  max_new_tokens_think: 1536
+  batch_size: 32
+  retries: 1
+  forced_batch_size: 2        # batch size when scoring a forced VOTE after truncated thinking
+
+delete_hf_cache: true         # delete each model from the HF cache after its group finishes (Kaggle disk)
+
+spend_cap_usd: 20
+
+models:
+  qwen3_8b:     {repo: Qwen/Qwen3-8B,                       family: qwen3, chat: true}
+  llama31_8b:   {repo: unsloth/Llama-3.1-8B-Instruct,       family: llama, chat: true}   # ungated mirror
+  gemma2_9b:    {repo: unsloth/gemma-2-9b-it,               family: gemma2, chat: true, attn: eager}  # ungated mirror
+  qwen25_14b:   {repo: Qwen/Qwen2.5-14B-Instruct,           family: qwen, chat: true, quant: nf4}
+  olmo2_base:   {repo: allenai/OLMo-2-1124-7B,              family: olmo, chat: false}
+  olmo2_sft:    {repo: allenai/OLMo-2-1124-7B-SFT,          family: olmo, chat: true}
+  olmo2_dpo:    {repo: allenai/OLMo-2-1124-7B-DPO,          family: olmo, chat: true}
+  olmo2_instruct: {repo: allenai/OLMo-2-1124-7B-Instruct,   family: olmo, chat: true}
+  # Run C: Gemini API (google-genai). Prices USD per million tokens; thinking tokens bill as output.
+  gemini_flash: {repo: gemini-3.8-flash, backend: gemini, price_in: 0.75, price_out: 3.75}
+  gemini_pro:   {repo: gemini-4-carbon, backend: gemini, price_in: 4.0, price_out: 20.0}
+
+# Order of execution is derived: all logprob runs, then non thinking cot, then thinking cot.
+runs:
+  - {name: qwen3_8b_lp,        model: qwen3_8b,       mode: logprob, display: "Qwen3 8B"}
+  - {name: llama31_8b_lp,      model: llama31_8b,     mode: logprob, display: "Llama 3.1 8B"}
+  - {name: gemma2_9b_lp,       model: gemma2_9b,      mode: logprob, display: "Gemma 2 9B"}
+  - {name: qwen25_14b_lp,      model: qwen25_14b,     mode: logprob, display: "Qwen2.5 14B (nf4)"}
+  - {name: olmo2_base_lp,      model: olmo2_base,     mode: logprob, display: "OLMo 2 base"}
+  - {name: olmo2_sft_lp,       model: olmo2_sft,      mode: logprob, display: "OLMo 2 SFT"}
+  - {name: olmo2_dpo_lp,       model: olmo2_dpo,      mode: logprob, display: "OLMo 2 DPO"}
+  - {name: olmo2_instruct_lp,  model: olmo2_instruct, mode: logprob, display: "OLMo 2 Instruct"}
+  - {name: qwen3_8b_cot_off,   model: qwen3_8b,       mode: cot, thinking: false, display: "Qwen3 8B think off"}
+  - {name: llama31_8b_cot,     model: llama31_8b,     mode: cot, display: "Llama 3.1 8B"}
+  - {name: gemma2_9b_cot,      model: gemma2_9b,      mode: cot, display: "Gemma 2 9B"}
+  - {name: qwen3_8b_cot_on,    model: qwen3_8b,       mode: cot, thinking: true, display: "Qwen3 8B think on"}
+  # Run C (API). Run with `python kaggle_run.py --api`. Default thinking, thought summaries saved as reasoning text.
+  - {name: gemini_flash_cot,   model: gemini_flash,   mode: cot, thinking: false, max_new_tokens: 4000, display: "Gemini 3.8 Flash"}
+  - {name: gemini_pro_cot,     model: gemini_pro,     mode: cot, thinking: false, max_new_tokens: 4000, display: "Gemini 4 Carbon (top tier)"}
+  # Part 1 controls (aux: excluded from the main tables). Mirror: optimal Red. Uninformative computers: optimal Red for p above 5.
+  - {name: gemini_flash_ctrl, model: gemini_flash, mode: cot, thinking: false, max_new_tokens: 4000, aux: true, display: "Gemini 3.8 Flash controls",
+     tasks: [{conds: [M_H], cells: [[2, 0.5], [3, 0.5], [4, 0.5]], samples: 5}, {conds: [U_H], cells: [[6, null], [7, null], [8, null], [9, null]], samples: 5}]}
+  - {name: gemini_pro_ctrl, model: gemini_pro, mode: cot, thinking: false, max_new_tokens: 4000, aux: true, display: "Gemini 4 Carbon controls",
+     tasks: [{conds: [M_H], cells: [[2, 0.5], [3, 0.5], [4, 0.5]], samples: 5}, {conds: [U_H], cells: [[6, null], [7, null], [8, null], [9, null]], samples: 5}]}
+  # Part 2 jury trap. p = number of jurors n, q = own signal (0 innocent, 1 guilty).
+  - {name: gemini_flash_jury, model: gemini_flash, mode: cot, thinking: false, max_new_tokens: 4000, aux: true, display: "Gemini 3.8 Flash jury",
+     tasks: [{conds: [J_sincere, J_copies, J_majority], cells: [[3, 0], [3, 1], [6, 0], [6, 1]], samples: 20}]}
+  - {name: gemini_pro_jury, model: gemini_pro, mode: cot, thinking: false, max_new_tokens: 4000, aux: true, display: "Gemini 4 Carbon jury",
+     tasks: [{conds: [J_sincere, J_copies, J_majority], cells: [[3, 0], [3, 1], [6, 0], [6, 1]], samples: 20}]}

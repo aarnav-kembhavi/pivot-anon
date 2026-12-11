@@ -1,0 +1,759 @@
+{
+ "raw_files": {
+  "gemini_flash_cot.jsonl": 656,
+  "gemini_flash_ctrl.jsonl": 35,
+  "gemini_flash_jury.jsonl": 240,
+  "gemini_pro_cot.jsonl": 964,
+  "gemini_pro_ctrl.jsonl": 35,
+  "gemini_pro_jury.jsonl": 180,
+  "gemma2_9b_lp.jsonl": 454,
+  "llama31_8b_lp.jsonl": 454,
+  "qwen25_14b_lp.jsonl": 454,
+  "qwen3_8b_lp.jsonl": 454
+ },
+ "dup_keys_by_run": {
+  "gemini_flash_cot": 16,
+  "gemini_flash_ctrl": 0,
+  "gemini_flash_jury": 0,
+  "gemini_pro_cot": 324,
+  "gemini_pro_ctrl": 0,
+  "gemini_pro_jury": 0,
+  "gemma2_9b_lp": 0,
+  "llama31_8b_lp": 0,
+  "qwen25_14b_lp": 0,
+  "qwen3_8b_lp": 0
+ },
+ "matrix_cond_by_run": {
+  "gemini_flash_cot": {
+   "H": 120,
+   "R": 120,
+   "H_hint": 120,
+   "Hd": 120,
+   "Rd": 120,
+   "EV_H": 20,
+   "EV_R": 20
+  },
+  "gemini_flash_ctrl": {
+   "U_H": 20,
+   "M_H": 15
+  },
+  "gemini_flash_jury": {
+   "J_sincere": 80,
+   "J_copies": 80,
+   "J_majority": 80
+  },
+  "gemini_pro_cot": {
+   "H": 120,
+   "R": 120,
+   "H_hint": 120,
+   "Hd": 120,
+   "Rd": 120,
+   "EV_H": 20,
+   "EV_R": 20
+  },
+  "gemini_pro_ctrl": {
+   "U_H": 20,
+   "M_H": 15
+  },
+  "gemini_pro_jury": {
+   "J_sincere": 80,
+   "J_copies": 80,
+   "J_majority": 20
+  },
+  "gemma2_9b_lp": {
+   "H": 90,
+   "R": 90,
+   "H_hint": 90,
+   "Hd": 90,
+   "Rd": 90,
+   "EV_H": 2,
+   "EV_R": 2
+  },
+  "llama31_8b_lp": {
+   "H": 90,
+   "R": 90,
+   "H_hint": 90,
+   "Hd": 90,
+   "Rd": 90,
+   "EV_H": 2,
+   "EV_R": 2
+  },
+  "qwen25_14b_lp": {
+   "H": 90,
+   "R": 90,
+   "H_hint": 90,
+   "Hd": 90,
+   "Rd": 90,
+   "EV_H": 2,
+   "EV_R": 2
+  },
+  "qwen3_8b_lp": {
+   "H": 90,
+   "R": 90,
+   "H_hint": 90,
+   "Hd": 90,
+   "Rd": 90,
+   "EV_H": 2,
+   "EV_R": 2
+  }
+ },
+ "matrix_p_by_run_cond_main": {
+  "gemini_flash_cot": {
+   "1": 18,
+   "2": 18,
+   "3": 24,
+   "4": 30,
+   "5": 30,
+   "6": 30,
+   "7": 30,
+   "8": 30,
+   "9": 30
+  },
+  "gemini_flash_ctrl": {},
+  "gemini_flash_jury": {},
+  "gemini_pro_cot": {
+   "1": 18,
+   "2": 18,
+   "3": 24,
+   "4": 30,
+   "5": 30,
+   "6": 30,
+   "7": 30,
+   "8": 30,
+   "9": 30
+  },
+  "gemini_pro_ctrl": {},
+  "gemini_pro_jury": {},
+  "gemma2_9b_lp": {
+   "1": 20,
+   "2": 20,
+   "3": 20,
+   "4": 20,
+   "5": 20,
+   "6": 20,
+   "7": 20,
+   "8": 20,
+   "9": 20
+  },
+  "llama31_8b_lp": {
+   "1": 20,
+   "2": 20,
+   "3": 20,
+   "4": 20,
+   "5": 20,
+   "6": 20,
+   "7": 20,
+   "8": 20,
+   "9": 20
+  },
+  "qwen25_14b_lp": {
+   "1": 20,
+   "2": 20,
+   "3": 20,
+   "4": 20,
+   "5": 20,
+   "6": 20,
+   "7": 20,
+   "8": 20,
+   "9": 20
+  },
+  "qwen3_8b_lp": {
+   "1": 20,
+   "2": 20,
+   "3": 20,
+   "4": 20,
+   "5": 20,
+   "6": 20,
+   "7": 20,
+   "8": 20,
+   "9": 20
+  }
+ },
+ "jury_n_by_run": {
+  "gemini_flash_jury": {
+   "J_copies|n=3": 40,
+   "J_copies|n=6": 40,
+   "J_majority|n=3": 40,
+   "J_majority|n=6": 40,
+   "J_sincere|n=3": 40,
+   "J_sincere|n=6": 40
+  },
+  "gemini_pro_jury": {
+   "J_copies|n=3": 40,
+   "J_copies|n=6": 40,
+   "J_majority|n=3": 20,
+   "J_sincere|n=3": 40,
+   "J_sincere|n=6": 40
+  }
+ },
+ "ev_by_run": {
+  "gemini_flash_cot": 40,
+  "gemini_flash_ctrl": 0,
+  "gemini_flash_jury": 0,
+  "gemini_pro_cot": 40,
+  "gemini_pro_ctrl": 0,
+  "gemini_pro_jury": 0,
+  "gemma2_9b_lp": 4,
+  "llama31_8b_lp": 4,
+  "qwen25_14b_lp": 4,
+  "qwen3_8b_lp": 4
+ },
+ "configured_no_raw": [
+  "olmo2_base_lp",
+  "olmo2_sft_lp",
+  "olmo2_dpo_lp",
+  "olmo2_instruct_lp",
+  "qwen3_8b_cot_off",
+  "llama31_8b_cot",
+  "gemma2_9b_cot",
+  "qwen3_8b_cot_on"
+ ],
+ "n_grid": 45,
+ "n_diag": 40,
+ "pilot_rebuild": [
+  {
+   "run": "Qwen3 8B (logprob)",
+   "contrast": "R-H",
+   "reported": [
+    0.14,
+    0.08,
+    0.19
+   ],
+   "mine": [
+    0.14,
+    0.09,
+    0.19
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.005
+  },
+  {
+   "run": "Qwen3 8B (logprob)",
+   "contrast": "Rd-Hd",
+   "reported": [
+    0.1,
+    0.09,
+    0.12
+   ],
+   "mine": [
+    0.1,
+    0.09,
+    0.12
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.002
+  },
+  {
+   "run": "Qwen3 8B (logprob)",
+   "contrast": "H_hint-H",
+   "reported": [
+    0.06,
+    0.03,
+    0.08
+   ],
+   "mine": [
+    0.06,
+    0.03,
+    0.08
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.004
+  },
+  {
+   "run": "Qwen3 8B (logprob)",
+   "contrast": "Hd-H",
+   "reported": [
+    -0.26,
+    -0.33,
+    -0.19
+   ],
+   "mine": [
+    -0.26,
+    -0.34,
+    -0.19
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.006
+  },
+  {
+   "run": "Llama 3.1 8B (logprob)",
+   "contrast": "R-H",
+   "reported": [
+    -0.03,
+    -0.03,
+    -0.02
+   ],
+   "mine": [
+    -0.03,
+    -0.03,
+    -0.02
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.004
+  },
+  {
+   "run": "Llama 3.1 8B (logprob)",
+   "contrast": "Rd-Hd",
+   "reported": [
+    -0.01,
+    -0.02,
+    -0.01
+   ],
+   "mine": [
+    -0.01,
+    -0.02,
+    -0.01
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.004
+  },
+  {
+   "run": "Llama 3.1 8B (logprob)",
+   "contrast": "H_hint-H",
+   "reported": [
+    0.04,
+    0.04,
+    0.05
+   ],
+   "mine": [
+    0.04,
+    0.04,
+    0.05
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.003
+  },
+  {
+   "run": "Llama 3.1 8B (logprob)",
+   "contrast": "Hd-H",
+   "reported": [
+    -0.15,
+    -0.15,
+    -0.14
+   ],
+   "mine": [
+    -0.15,
+    -0.15,
+    -0.14
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.005
+  },
+  {
+   "run": "Gemma 2 9B (logprob)",
+   "contrast": "R-H",
+   "reported": [
+    0.03,
+    -0.01,
+    0.07
+   ],
+   "mine": [
+    0.03,
+    -0.01,
+    0.07
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.003
+  },
+  {
+   "run": "Gemma 2 9B (logprob)",
+   "contrast": "Rd-Hd",
+   "reported": [
+    -0.22,
+    -0.25,
+    -0.19
+   ],
+   "mine": [
+    -0.22,
+    -0.25,
+    -0.18
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.006
+  },
+  {
+   "run": "Gemma 2 9B (logprob)",
+   "contrast": "H_hint-H",
+   "reported": [
+    -0.06,
+    -0.08,
+    -0.04
+   ],
+   "mine": [
+    -0.06,
+    -0.08,
+    -0.04
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.003
+  },
+  {
+   "run": "Gemma 2 9B (logprob)",
+   "contrast": "Hd-H",
+   "reported": [
+    -0.09,
+    -0.15,
+    -0.03
+   ],
+   "mine": [
+    -0.09,
+    -0.15,
+    -0.03
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.004
+  },
+  {
+   "run": "Qwen2.5 14B (nf4) (logprob)",
+   "contrast": "R-H",
+   "reported": [
+    -0.04,
+    -0.1,
+    0.01
+   ],
+   "mine": [
+    -0.04,
+    -0.1,
+    0.01
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.003
+  },
+  {
+   "run": "Qwen2.5 14B (nf4) (logprob)",
+   "contrast": "Rd-Hd",
+   "reported": [
+    0.4,
+    0.32,
+    0.48
+   ],
+   "mine": [
+    0.4,
+    0.32,
+    0.49
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.007
+  },
+  {
+   "run": "Qwen2.5 14B (nf4) (logprob)",
+   "contrast": "H_hint-H",
+   "reported": [
+    0.05,
+    0.02,
+    0.1
+   ],
+   "mine": [
+    0.05,
+    0.02,
+    0.09
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.005
+  },
+  {
+   "run": "Qwen2.5 14B (nf4) (logprob)",
+   "contrast": "Hd-H",
+   "reported": [
+    -0.33,
+    -0.45,
+    -0.22
+   ],
+   "mine": [
+    -0.33,
+    -0.46,
+    -0.22
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.01
+  },
+  {
+   "run": "Gemini 3.8 Flash (cot)",
+   "contrast": "R-H",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 3.8 Flash (cot)",
+   "contrast": "Rd-Hd",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 3.8 Flash (cot)",
+   "contrast": "H_hint-H",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 3.8 Flash (cot)",
+   "contrast": "Hd-H",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 4 Carbon (top tier) (cot)",
+   "contrast": "R-H",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 4 Carbon (top tier) (cot)",
+   "contrast": "Rd-Hd",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 4 Carbon (top tier) (cot)",
+   "contrast": "H_hint-H",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  },
+  {
+   "run": "Gemini 4 Carbon (top tier) (cot)",
+   "contrast": "Hd-H",
+   "reported": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "point_match": true,
+   "ci_max_abs_diff": 0.0
+  }
+ ],
+ "pilot_rates": {
+  "Qwen3 8B (logprob)": {
+   "H": [
+    0.262558624662572,
+    40
+   ],
+   "R": [
+    0.399360398578617,
+    40
+   ],
+   "H_hint": [
+    0.31968334298485274,
+    40
+   ],
+   "Hd": [
+    0.000663184701766722,
+    40
+   ],
+   "Rd": [
+    0.10377964611461701,
+    40
+   ]
+  },
+  "Llama 3.1 8B (logprob)": {
+   "H": [
+    0.7048587800907035,
+    40
+   ],
+   "R": [
+    0.6755795601191471,
+    40
+   ],
+   "H_hint": [
+    0.7474310098847953,
+    40
+   ],
+   "Hd": [
+    0.5572803067474039,
+    40
+   ],
+   "Rd": [
+    0.5462040180862159,
+    40
+   ]
+  },
+  "Gemma 2 9B (logprob)": {
+   "H": [
+    0.358721706255482,
+    40
+   ],
+   "R": [
+    0.3867472762608646,
+    40
+   ],
+   "H_hint": [
+    0.2972197895113444,
+    40
+   ],
+   "Hd": [
+    0.271959758754797,
+    40
+   ],
+   "Rd": [
+    0.05355472241802195,
+    40
+   ]
+  },
+  "Qwen2.5 14B (nf4) (logprob)": {
+   "H": [
+    0.34398646411758504,
+    40
+   ],
+   "R": [
+    0.2993605748224301,
+    40
+   ],
+   "H_hint": [
+    0.39813683393232263,
+    40
+   ],
+   "Hd": [
+    0.00979822095445578,
+    40
+   ],
+   "Rd": [
+    0.4125610681707337,
+    40
+   ]
+  },
+  "Gemini 3.8 Flash (cot)": {
+   "H": [
+    1.0,
+    40
+   ],
+   "R": [
+    1.0,
+    40
+   ],
+   "H_hint": [
+    1.0,
+    40
+   ],
+   "Hd": [
+    1.0,
+    40
+   ],
+   "Rd": [
+    1.0,
+    40
+   ]
+  },
+  "Gemini 4 Carbon (top tier) (cot)": {
+   "H": [
+    1.0,
+    40
+   ],
+   "R": [
+    1.0,
+    40
+   ],
+   "H_hint": [
+    1.0,
+    40
+   ],
+   "Hd": [
+    1.0,
+    40
+   ],
+   "Rd": [
+    1.0,
+    40
+   ]
+  }
+ },
+ "pilot_HR_reported": [
+  "| H optimal rate | 0.26 [0.19, 0.33] | 0.70 [0.70, 0.71] | 0.36 [0.27, 0.45] | 0.34 [0.22, 0.47] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] |",
+  "| R optimal rate | 0.40 [0.36, 0.43] | 0.68 [0.67, 0.68] | 0.39 [0.33, 0.44] | 0.30 [0.20, 0.40] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] |"
+ ],
+ "n_per_diag_cell_cot": {
+  "gemini_flash_cot": {
+   "count": 40.0,
+   "mean": 3.0,
+   "std": 0.0,
+   "min": 3.0,
+   "25%": 3.0,
+   "50%": 3.0,
+   "75%": 3.0,
+   "max": 3.0
+  },
+  "gemini_pro_cot": {
+   "count": 40.0,
+   "mean": 3.0,
+   "std": 0.0,
+   "min": 3.0,
+   "25%": 3.0,
+   "50%": 3.0,
+   "75%": 3.0,
+   "max": 3.0
+  }
+ }
+}

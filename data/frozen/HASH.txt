@@ -1,0 +1,5 @@
+sha256(data/frozen/test_pool.jsonl) = b446ba792751e5e773fa65f53ab0f845ce7a3c0f801360f340eb255c0b09e00c
+sha256(data/panel/pairs.jsonl, the dev set) = 342eefe56c051c0d7859431ccf96e15308a8c4542f4c324d59ff123d14b8fc11
+seed = 20261209
+n_pool = 1000
+frozen with data/frozen/make_pool.py

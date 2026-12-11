@@ -1,0 +1,8 @@
+sha256(data/frozen/mp_A.jsonl) = 280def4d8698a73146f5e499903ceb0f293922ef72eb95a71cf54f2b4687a7e5
+sha256(data/frozen/mp_B.jsonl) = 884514c251518a69d414c3c52e250a2b02eeafb949fd7a7210ecccd75f68718c
+sha256(source data/frozen/mp_src/multipref.parquet) = 14dfd204e4e25e426a49904e738e1edd5269bc5fcd5fc3b2b9344864c3569d87
+seed = 20261216
+sizes {'MP_A': 2691, 'MP_B': 2689}; groups crossing: 0
+split by prompt_group, stratified by source
+MP_B IS SEALED: no run may read it until the owner says so.
+UNSEALED 2026-12-11T17:47:23Z by owner instruction in chat; first read by the holdout run (reports/plans/HOLDOUT_MPB.md, hash in HASH_LOG)
