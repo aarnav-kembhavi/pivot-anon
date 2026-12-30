@@ -1,0 +1,8 @@
+{
+ "olmo2_base@phase0": "OSError: [Errno 30] Read-only file system: '/kaggle/tmp/hf/hub/models--allenai--OLMo-2-1124-7B/blobs/de0b6a357d03676c4986588aaf4dc96afc3f44a0498514961d2b2cfa1940655e.d2ffa082.incomplete'",
+ "olmo2_sft@phase0": "OSError: [Errno 30] Read-only file system: '/kaggle/tmp/hf/hub/models--allenai--OLMo-2-1124-7B-SFT'",
+ "olmo2_dpo@phase0": "OSError: [Errno 30] Read-only file system: '/kaggle/tmp/hf/hub/models--allenai--OLMo-2-1124-7B-DPO'",
+ "olmo2_instruct@phase0": "OSError: [Errno 30] Read-only file system: '/kaggle/tmp/hf/hub/models--allenai--OLMo-2-1124-7B-Instruct'",
+ "or_qwen_jury": "CostCap: spend cap reached: $1.94 of $2.00 (5 in flight, max $0.012 per call)",
+ "or_qwenon_jury": "CostCap: spend cap reached: $3.83 of $4.00 (4 in flight, max $0.036 per call)"
+}

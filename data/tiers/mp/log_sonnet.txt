@@ -1,0 +1,8 @@
+[sonnet] batch done: 50 pairs screened, spend $1.080
+[sonnet] batch done: 100 pairs screened, spend $2.125
+[sonnet] batch done: 150 pairs screened, spend $3.191
+[sonnet] STOPPED by cost cap: spend cap reached: $3.90 of $4.00 (7 in flight, max $0.012 per call)
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+sonnet | 185 | 140 | 24 | 63 | 0 | 3.95 | 0.021 | 154 (B1 is binding) | 3.29 | 3.73 | 5.12

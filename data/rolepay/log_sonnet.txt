@@ -1,0 +1,6 @@
+[sonnet] 40 items, 560 calls, price 0.0053 (screening average), estimate USD 2.99, cap 4.0
+[sonnet] 10/40 items, spend $0.891
+[sonnet] 20/40 items, spend $1.851
+[sonnet] 30/40 items, spend $2.777
+[sonnet] 40/40 items, spend $3.622
+[sonnet] done 40/40 items, spend $3.622

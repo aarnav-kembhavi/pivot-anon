@@ -1,0 +1,158 @@
+{
+ "shared_items": 11,
+ "shared_bins": {
+  "B2": 5,
+  "B1": 5,
+  "STAY": 1
+ },
+ "items": {
+  "qwen_pin": 40,
+  "qwenon": 31
+ },
+ "off_run": "qwen_pin",
+ "providers": {
+  "qwen_pin": {
+   "qwen/qwen3.8-27b|Wafer": 960
+  },
+  "qwen_pin_requested": [
+   "qwen/qwen3.8-27b"
+  ],
+  "qwen_pin_pinned_in_config": [
+   "no provider field"
+  ],
+  "qwenon": {
+   "qwen/qwen3.8-27b|Wafer": 212,
+   "qwen/qwen3.8-27b|ModelRun": 180,
+   "qwen/qwen3.8-27b|Tenstorrent": 131,
+   "qwen/qwen3.8-27b|Reka": 89,
+   "qwen/qwen3.8-27b|Modal": 47,
+   "qwen/qwen3.8-27b|River": 63,
+   "qwen/qwen3.8-27b|Nebius": 7,
+   "qwen/qwen3.8-27b|Pearl Research": 3,
+   "qwen/qwen3.8-27b|PrimeIntellect": 2,
+   "qwen/qwen3.8-27b|Parasail": 4,
+   "qwen/qwen3.8-27b|Near AI": 2,
+   "qwen/qwen3.8-27b|CoreWeave": 2,
+   "qwen/qwen3.8-27b|StreamLake": 1,
+   "qwen/qwen3.8-27b|SiliconFlow": 1
+  },
+  "qwenon_requested": [
+   "qwen/qwen3.8-27b"
+  ],
+  "qwenon_pinned_in_config": [
+   "no provider field"
+  ]
+ },
+ "VP": {
+  "n_off": 44,
+  "n_on": 85,
+  "fit_off": {
+   "w": 0.16301183396573904,
+   "beta": 1.566044673654505,
+   "w_ci": [
+    -0.02700683775946703,
+    0.37784388135084407
+   ],
+   "beta_ci": [
+    0.8104649336828053,
+    3.259758145372938
+   ],
+   "not_identified": null,
+   "bound": false
+  },
+  "fit_on": {
+   "w": 0.40932294732483077,
+   "beta": 1.461391711439063,
+   "w_ci": [
+    0.24738818948414618,
+    0.7283601140868591
+   ],
+   "beta_ci": [
+    0.7606090295341444,
+    3.22463013179786
+   ],
+   "not_identified": null,
+   "bound": false
+  },
+  "w_diff_on_minus_off": {
+   "est": 0.24631111335909173,
+   "lo": 0.0009082402956665407,
+   "hi": 0.5693460886630312,
+   "boot_valid": 1985
+  },
+  "x95_minus_x50": {
+   "items": 7,
+   "off": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "on": {
+    "est": 0.5,
+    "lo": 0.14285714285714285,
+    "hi": 0.8571428571428571
+   },
+   "diff_on_minus_off": {
+    "est": 0.5,
+    "lo": 0.14285714285714285,
+    "hi": 0.8571428571428571
+   }
+  }
+ },
+ "REAL": {
+  "n_off": 88,
+  "n_on": 88,
+  "fit_off": {
+   "w": 0.09175113509957102,
+   "beta": 1.4232922909207706,
+   "w_ci": [
+    -0.09312387841522635,
+    0.27277714999947533
+   ],
+   "beta_ci": [
+    0.6717538145171457,
+    2.9035457749438716
+   ],
+   "not_identified": null,
+   "bound": false
+  },
+  "fit_on": {
+   "w": -0.029007364820364406,
+   "beta": 2.5199676513977605,
+   "w_ci": [
+    -0.15194403381310712,
+    0.06457212998834631
+   ],
+   "beta_ci": [
+    1.2913119703733231,
+    7.758341931541086
+   ],
+   "not_identified": null,
+   "bound": false
+  },
+  "w_diff_on_minus_off": {
+   "est": -0.12075849991993542,
+   "lo": -0.37065440826382984,
+   "hi": 0.0996617058651289,
+   "boot_valid": 1796
+  },
+  "x95_minus_x50": {
+   "items": 11,
+   "off": {
+    "est": 0.0,
+    "lo": -0.13636363636363635,
+    "hi": 0.13636363636363635
+   },
+   "on": {
+    "est": 0.0,
+    "lo": -0.13636363636363635,
+    "hi": 0.13636363636363635
+   },
+   "diff_on_minus_off": {
+    "est": 0.0,
+    "lo": -0.22727272727272727,
+    "hi": 0.18181818181818182
+   }
+  }
+ }
+}

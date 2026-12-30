@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+dspro_pin | 15 | 15 | 4 | 34 | 816 | 0.0006 (screening average) | 0.47
+TOTAL estimated USD 0.47 (limit 20)
+[dspro_pin] 10/34 items, spend $0.174 of $0.80
+[dspro_pin] 20/34 items, spend $0.330 of $0.80
+[dspro_pin] 30/34 items, spend $0.496 of $0.80
+[dspro_pin] done 34/34 items, spend $0.564

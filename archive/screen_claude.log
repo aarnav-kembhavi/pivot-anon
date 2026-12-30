@@ -1,0 +1,30 @@
+At line:1 char:106
++ ... ame=\x27python.exe\x27" | Where-Object {$_.CommandLine -match \x27scr ...
++                                                                  ~
+You must provide a value expression following the '-match' operator.
+At line:1 char:107
++ ... .exe\x27" | Where-Object {$_.CommandLine -match \x27screen.py run\x27 ...
++                                                     ~~~~~~~~~~~~~
+Unexpected token '\x27screen.py' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedValueExpression
+ 
+[haiku] batch done: 50 pairs screened, spend $0.042
+[haiku] stopping after the first batch: cost table needs the owner's approval before any further batch
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (20 calls x 15+15 bins + 10 STAY)
+haiku | 50 | 12 | 6 | 4 | 1 | 0.04 | 0.001 | 250 (B2 is binding) | 0.21 | 0.04 | 0.17
+[sonnet] batch done: 50 pairs screened, spend $0.793
+[sonnet] stopping after the first batch: cost table needs the owner's approval before any further batch
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (20 calls x 15+15 bins + 10 STAY)
+sonnet | 50 | 6 | 6 | 0 | 19 | 0.79 | 0.016 | never (rate 0 so far for B2) | 7.93 | 3.83 | 3.17
+[opus] batch done: 50 pairs screened, spend $2.070
+[opus] stopping after the first batch: cost table needs the owner's approval before any further batch
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (20 calls x 15+15 bins + 10 STAY)
+opus | 50 | 7 | 6 | 0 | 14 | 2.07 | 0.041 | never (rate 0 so far for B2) | 20.70 | 9.27 | 8.28
+SCREEN_DONE

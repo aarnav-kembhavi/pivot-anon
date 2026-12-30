@@ -1,0 +1,4 @@
+[sonnet] done 40/40 items, spend $1.999
+[flash] done 40/40 items, spend $0.607
+[gpt62sol] done 40/40 items, spend $0.833
+ALLDONE

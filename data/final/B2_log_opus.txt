@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+opus | 15 | 15 | 0 | 30 | 720 | 0.0124 (screening average) | 8.91
+TOTAL estimated USD 8.91 (limit 20)
+[opus] 10/30 items, spend $2.986 of $12.00
+[opus] 20/30 items, spend $6.269 of $12.00
+[opus] 30/30 items, spend $10.199 of $12.00
+[opus] done 30/30 items, spend $10.199

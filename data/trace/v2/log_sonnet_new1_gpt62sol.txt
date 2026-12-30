@@ -1,0 +1,4 @@
+sonnet new: 400 answers, 400 to code, spend so far $20.54 of 25.0
+  200/400 coded, spend $21.49
+  400/400 coded, spend $22.44
+sonnet new: coded 400, spend now $22.442 of 25.0

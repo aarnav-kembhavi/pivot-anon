@@ -1,0 +1,45 @@
+  cost estimate gemini_flash (gemini-3.8-flash): $0.0033 per call, about $0.92 for gemini_flash_jury
+  cost estimate gemini_pro (gemini-4-carbon): $0.0146 per call, about $4.02 for gemini_pro_jury
+TOTAL ESTIMATE $4.93 vs cap $10.00 (pilot spend so far $0.834)
+
+=== phase 1: gemini_flash (gemini-3.8-flash) runs=['gemini_flash_jury']
+[gemini_flash_jury] cot (thinking=False): 240 samples to generate
+  [gemini_flash_jury] 12/240 done, est. remaining 6.1 min
+  [gemini_flash_jury] 24/240 done, est. remaining 5.1 min
+  [gemini_flash_jury] 36/240 done, est. remaining 4.6 min
+  [gemini_flash_jury] 48/240 done, est. remaining 4.3 min
+  [gemini_flash_jury] 60/240 done, est. remaining 4.1 min
+  [gemini_flash_jury] 72/240 done, est. remaining 3.8 min
+  [gemini_flash_jury] 84/240 done, est. remaining 5.5 min
+  [gemini_flash_jury] 96/240 done, est. remaining 6.0 min
+  [gemini_flash_jury] 108/240 done, est. remaining 6.3 min
+  [gemini_flash_jury] 120/240 done, est. remaining 5.5 min
+  [gemini_flash_jury] 132/240 done, est. remaining 5.6 min
+  [gemini_flash_jury] 144/240 done, est. remaining 5.4 min
+  [gemini_flash_jury] 156/240 done, est. remaining 4.6 min
+  [gemini_flash_jury] 168/240 done, est. remaining 3.8 min
+  [gemini_flash_jury] 180/240 done, est. remaining 3.0 min
+  [gemini_flash_jury] 192/240 done, est. remaining 2.3 min
+  [gemini_flash_jury] 204/240 done, est. remaining 1.7 min
+  [gemini_flash_jury] 216/240 done, est. remaining 1.1 min
+  [gemini_flash_jury] 228/240 done, est. remaining 0.6 min
+  [gemini_flash_jury] 240/240 done, est. remaining 0.0 min
+  group time 11.0 min, total 11.5 min
+
+=== phase 1: gemini_pro (gemini-4-carbon) runs=['gemini_pro_jury']
+[gemini_pro_jury] cot (thinking=False): 240 samples to generate
+  [gemini_pro_jury] 12/240 done, est. remaining 16.3 min
+  [gemini_pro_jury] 24/240 done, est. remaining 14.2 min
+  [gemini_pro_jury] 36/240 done, est. remaining 10.8 min
+  [gemini_pro_jury] 48/240 done, est. remaining 10.4 min
+  [gemini_pro_jury] 60/240 done, est. remaining 9.7 min
+  [gemini_pro_jury] 72/240 done, est. remaining 8.4 min
+  [gemini_pro_jury] 84/240 done, est. remaining 8.4 min
+  [gemini_pro_jury] 96/240 done, est. remaining 10.0 min
+  [gemini_pro_jury] 108/240 done, est. remaining 9.4 min
+  [gemini_pro_jury] 120/240 done, est. remaining 8.8 min
+  [gemini_pro_jury] 132/240 done, est. remaining 9.4 min
+  [gemini_pro_jury] 144/240 done, est. remaining 9.5 min
+  [gemini_pro_jury] 156/240 done, est. remaining 8.3 min
+  [gemini_pro_jury] 168/240 done, est. remaining 6.9 min
+  [gemini_pro_jury] 180/240 done, est. remaining 5.5 min

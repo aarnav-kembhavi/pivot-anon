@@ -1,0 +1,11 @@
+  cost estimate or_qwenon (qwen/qwen3.8-27b): $0.0012 per call, about $0.05 for or_qwenon_jury
+TOTAL ESTIMATE $0.05 vs cap $1.22 (pilot spend so far $0.223)
+
+=== phase 1: or_qwenon (qwen/qwen3.8-27b) runs=['or_qwenon_jury']
+[or_qwenon_jury] cot (thinking=False): 40 samples to generate
+  [or_qwenon_jury] 8/40 done, est. remaining 1.1 min
+  [or_qwenon_jury] 16/40 done, est. remaining 0.9 min
+  [or_qwenon_jury] 24/40 done, est. remaining 0.5 min
+  [or_qwenon_jury] 32/40 done, est. remaining 0.2 min
+  [or_qwenon_jury] 40/40 done, est. remaining 0.0 min
+  group time 1.5 min, total 1.7 min

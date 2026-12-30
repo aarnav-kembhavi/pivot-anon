@@ -1,0 +1,3 @@
+[B4 flash] items 30 planned 240 done 5 todo 235 cap 0.9
+[B4 flash] after 100 calls: spend 0.575, projection 1.35 vs cap 0.9
+PROJECTION OVER CAP: stopping

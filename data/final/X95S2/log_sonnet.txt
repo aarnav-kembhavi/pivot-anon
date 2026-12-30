@@ -1,0 +1,3 @@
+[sonnet] planned 300 done 8 todo 292 cap 2.25
+[sonnet] after 100 calls: spend 0.705, projection 2.06 vs cap 2.25
+[sonnet] finished, spend 2.026

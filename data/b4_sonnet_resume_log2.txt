@@ -1,0 +1,46 @@
+[B4 sonnet] items 30 planned 240 done 105 todo 135 cap 1.97
+Traceback (most recent call last):
+  File "<repo>\b4_run.py", line 48, in <module>
+    if a.cmd == "run": run(a)
+                       ^^^^^^
+  File "<repo>\b4_run.py", line 39, in run
+    with ThreadPoolExecutor(8) as ex: list(ex.map(one, first))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\b4_run.py", line 28, in one
+    try: txt = screen.robust(call, system, user)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\screen.py", line 111, in robust
+    return call(system, user)
+           ^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 106, in __call__
+    r = self.client.messages.create(**kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\screen.py", line 103, in cr
+    r = orig(*a, **k); tl.served = getattr(r, "model", None); return r
+        ^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\_utils\_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\resources\messages\messages.py", line 1009, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\_base_client.py", line 1535, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\_base_client.py", line 1194, in request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'request_id': 'req_011CiJLBwrc7BBKPPvCe5NM5'}

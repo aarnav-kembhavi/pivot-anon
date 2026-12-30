@@ -1,0 +1,97 @@
+
+=== phase 1: or_qwenon (qwen/qwen3.8-27b) runs=['or_qwenon_puzzle', 'or_qwenon_jury']
+[or_qwenon_puzzle] cot (thinking=False): 240 samples to generate
+  [or_qwenon_puzzle] 8/240 done, est. remaining 6.2 min
+  [or_qwenon_puzzle] 16/240 done, est. remaining 6.1 min
+  [or_qwenon_puzzle] 24/240 done, est. remaining 5.6 min
+  [or_qwenon_puzzle] 32/240 done, est. remaining 5.0 min
+  [or_qwenon_puzzle] 40/240 done, est. remaining 4.7 min
+  [or_qwenon_puzzle] 48/240 done, est. remaining 4.7 min
+  [or_qwenon_puzzle] 56/240 done, est. remaining 4.6 min
+  [or_qwenon_puzzle] 64/240 done, est. remaining 4.8 min
+  [or_qwenon_puzzle] 72/240 done, est. remaining 4.6 min
+  [or_qwenon_puzzle] 80/240 done, est. remaining 4.8 min
+  [or_qwenon_puzzle] 88/240 done, est. remaining 4.5 min
+  [or_qwenon_puzzle] 96/240 done, est. remaining 4.3 min
+  [or_qwenon_puzzle] 104/240 done, est. remaining 4.0 min
+  [or_qwenon_puzzle] 112/240 done, est. remaining 3.7 min
+  [or_qwenon_puzzle] 120/240 done, est. remaining 3.4 min
+  [or_qwenon_puzzle] 128/240 done, est. remaining 3.1 min
+  [or_qwenon_puzzle] 136/240 done, est. remaining 2.8 min
+  [or_qwenon_puzzle] 144/240 done, est. remaining 2.5 min
+  [or_qwenon_puzzle] 152/240 done, est. remaining 2.2 min
+  [or_qwenon_puzzle] 160/240 done, est. remaining 2.0 min
+  [or_qwenon_puzzle] 168/240 done, est. remaining 1.8 min
+  [or_qwenon_puzzle] 176/240 done, est. remaining 1.5 min
+  [or_qwenon_puzzle] 184/240 done, est. remaining 1.3 min
+  [or_qwenon_puzzle] 192/240 done, est. remaining 1.1 min
+  [or_qwenon_puzzle] 200/240 done, est. remaining 0.9 min
+  [or_qwenon_puzzle] 208/240 done, est. remaining 0.7 min
+  [or_qwenon_puzzle] 216/240 done, est. remaining 0.5 min
+  [or_qwenon_puzzle] 224/240 done, est. remaining 0.4 min
+  [or_qwenon_puzzle] 232/240 done, est. remaining 0.2 min
+  [or_qwenon_puzzle] 240/240 done, est. remaining 0.0 min
+[or_qwenon_jury] cot (thinking=False): 240 samples to generate
+  [or_qwenon_jury] 8/240 done, est. remaining 21.1 min
+  [or_qwenon_jury] 16/240 done, est. remaining 13.9 min
+  [or_qwenon_jury] 24/240 done, est. remaining 15.7 min
+  [or_qwenon_jury] 32/240 done, est. remaining 14.1 min
+  [or_qwenon_jury] 40/240 done, est. remaining 12.8 min
+  [or_qwenon_jury] 48/240 done, est. remaining 12.2 min
+  [or_qwenon_jury] 56/240 done, est. remaining 11.3 min
+  [or_qwenon_jury] 64/240 done, est. remaining 10.7 min
+  [or_qwenon_jury] 72/240 done, est. remaining 10.6 min
+  [or_qwenon_jury] 80/240 done, est. remaining 10.3 min
+  [or_qwenon_jury] 88/240 done, est. remaining 15.6 min
+  [or_qwenon_jury] 96/240 done, est. remaining 19.8 min
+  [or_qwenon_jury] 104/240 done, est. remaining 24.5 min
+  [or_qwenon_jury] 112/240 done, est. remaining 25.8 min
+  [or_qwenon_jury] 120/240 done, est. remaining 26.5 min
+  [or_qwenon_jury] 128/240 done, est. remaining 26.1 min
+  [or_qwenon_jury] 136/240 done, est. remaining 31.6 min
+  [or_qwenon_jury] 144/240 done, est. remaining 29.8 min
+  [or_qwenon_jury] 152/240 done, est. remaining 31.0 min
+  [or_qwenon_jury] 160/240 done, est. remaining 28.6 min
+  RUN FAILED or_qwenon_jury: CostCap: spend cap reached: $3.83 of $4.00 (4 in flight, max $0.036 per call)
+Traceback (most recent call last):
+  File "<repo>\kaggle_run.py", line 164, in main
+    (rerun_truncated if a.rerun_truncated else run_logprob if r["mode"] == "logprob" else run_cot)(backend, r, cfg, path)
+  File "<repo>\pivot\runner.py", line 625, in run_cot
+    for chunk, res in batched(tasks, getattr(backend, "gen_bs", c["batch_size"]), gen):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\pivot\runner.py", line 67, in batched
+    res = fn(chunk)
+          ^^^^^^^^^
+  File "<repo>\pivot\runner.py", line 608, in gen
+    return backend.generate_batch([state[tuple(k)]["prompt"] for k in chunk], max_new, T)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\pivot\runner.py", line 436, in generate_batch
+    return list(ex.map(lambda pr: self._call(pr, max_new, temperature), prompts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\pivot\runner.py", line 436, in <lambda>
+    return list(ex.map(lambda pr: self._call(pr, max_new, temperature), prompts))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\pivot\runner.py", line 424, in _call
+    txt = orouter.ORCaller(spec, self.spend)(None, prompt); self.served.add(orouter.otl.served); return txt
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\orouter.py", line 28, in __call__
+    s = self.spec; self.spend.check()
+                   ^^^^^^^^^^^^^^^^^^
+  File "<repo>\pivot\runner.py", line 264, in check
+    raise CostCap(f"spend cap reached: ${self.d['total']:.2f} of ${self.cap:.2f} ({self.inflight} in flight, max ${self.max_call:.3f} per call)")
+pivot.runner.CostCap: spend cap reached: $3.83 of $4.00 (4 in flight, max $0.036 per call)
+  group time 75.9 min, total 75.9 min

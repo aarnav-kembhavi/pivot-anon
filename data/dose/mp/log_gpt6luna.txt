@@ -1,0 +1,8 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+gpt6luna | 15 | 15 | 10 | 40 | 960 | 0.0001 (screening average) | 0.07
+TOTAL estimated USD 0.07 (limit 20)
+[gpt6luna] 10/40 items, spend $0.023 of $3.00
+[gpt6luna] 20/40 items, spend $0.046 of $3.00
+[gpt6luna] 30/40 items, spend $0.064 of $3.00
+[gpt6luna] 40/40 items, spend $0.086 of $3.00
+[gpt6luna] done 40/40 items, spend $0.086

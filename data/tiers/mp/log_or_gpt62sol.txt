@@ -1,0 +1,9 @@
+[gpt62sol] batch done: 50 pairs screened, spend $0.299
+[gpt62sol] batch done: 100 pairs screened, spend $0.572
+[gpt62sol] batch done: 150 pairs screened, spend $0.851
+[gpt62sol] batch done: 200 pairs screened, spend $1.148
+[gpt62sol] reached 200 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+gpt62sol | 200 | 60 | 37 | 20 | 38 | 1.15 | 0.006 | 200 (B2 is binding) | 1.15 | 1.51 | 1.38

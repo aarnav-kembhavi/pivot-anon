@@ -1,0 +1,8 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+flash | 15 | 15 | 10 | 40 | 960 | 0.0017 (screening average) | 1.65
+TOTAL estimated USD 1.65 (limit 20)
+[flash] 10/40 items, spend $0.533 of $3.50
+[flash] 20/40 items, spend $1.207 of $3.50
+[flash] 30/40 items, spend $2.046 of $3.50
+[flash] 40/40 items, spend $2.521 of $3.50
+[flash] done 40/40 items, spend $2.521

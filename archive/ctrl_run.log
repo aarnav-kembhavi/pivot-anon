@@ -1,0 +1,17 @@
+  cost estimate gemini_flash (gemini-3.8-flash): $0.0035 per call, about $0.14 for gemini_flash_ctrl
+  cost estimate gemini_pro (gemini-4-carbon): $0.0120 per call, about $0.48 for gemini_pro_ctrl
+TOTAL ESTIMATE $0.63 vs cap $10.00 (pilot spend so far $0.093)
+
+=== phase 1: gemini_flash (gemini-3.8-flash) runs=['gemini_flash_ctrl']
+[gemini_flash_ctrl] cot (thinking=False): 35 samples to generate
+  [gemini_flash_ctrl] 12/35 done, est. remaining 0.5 min
+  [gemini_flash_ctrl] 24/35 done, est. remaining 0.2 min
+  [gemini_flash_ctrl] 35/35 done, est. remaining 0.0 min
+  group time 0.9 min, total 1.4 min
+
+=== phase 1: gemini_pro (gemini-4-carbon) runs=['gemini_pro_ctrl']
+[gemini_pro_ctrl] cot (thinking=False): 35 samples to generate
+  [gemini_pro_ctrl] 12/35 done, est. remaining 0.6 min
+  [gemini_pro_ctrl] 24/35 done, est. remaining 0.3 min
+  [gemini_pro_ctrl] 35/35 done, est. remaining 0.0 min
+  group time 1.2 min, total 2.6 min

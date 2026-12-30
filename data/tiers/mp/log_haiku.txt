@@ -1,0 +1,8 @@
+[haiku] batch done: 110 pairs screened, spend $0.091
+[haiku] batch done: 160 pairs screened, spend $0.132
+[haiku] batch done: 200 pairs screened, spend $0.165
+[haiku] reached 200 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+haiku | 200 | 173 | 18 | 92 | 0 | 0.17 | 0.001 | 222 (B1 is binding) | 0.18 | 0.14 | 0.20

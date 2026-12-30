@@ -1,0 +1,6 @@
+[flash] 40 items, 560 calls, price 0.0017 (screening average), estimate USD 0.95, cap 3.0
+[flash] 10/40 items, spend $0.627
+[flash] 20/40 items, spend $1.204
+[flash] 30/40 items, spend $1.803
+[flash] 40/40 items, spend $2.494
+[flash] done 40/40 items, spend $2.494

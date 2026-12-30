@@ -1,0 +1,5 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+opus | 9 | 9 | 0 | 18 | 432 | 0.0088 (degraded screening average) | 3.79
+TOTAL estimated USD 3.79 (limit 20)
+[opus] 10/18 items, spend $2.364 of $6.00
+[opus] done 18/18 items, spend $4.701

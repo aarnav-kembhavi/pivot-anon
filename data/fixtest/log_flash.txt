@@ -1,0 +1,8 @@
+[flash] 150 items, 600 calls, estimate USD 1.01, cap 2.0
+[flash] 25/150 items, spend $0.252
+[flash] 50/150 items, spend $0.527
+[flash] 75/150 items, spend $0.755
+[flash] 100/150 items, spend $1.019
+[flash] 125/150 items, spend $1.262
+[flash] 150/150 items, spend $1.519
+[flash] done 150/150 items, spend $1.519

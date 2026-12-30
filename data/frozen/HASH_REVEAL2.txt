@@ -1,0 +1,2 @@
+b216c89bc2f1f554ac2c6486b0356dc2b2024ea44df8672a585fd0a2fb110a40 *prereg/reveal2_plan.md 2026-12-21T20:02:07Z reveal follow-up preregistration, before any paid call
+51643106d6e2672f1274b7b6fe6c8a6d5cda6d8c75b9b70186647c767b95df46 *reveal2.py 2026-12-21T20:02:07Z reveal2.py at prereg time

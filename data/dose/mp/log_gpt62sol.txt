@@ -1,0 +1,8 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+gpt62sol | 15 | 15 | 10 | 40 | 960 | 0.0014 (screening average) | 1.38
+TOTAL estimated USD 1.38 (limit 20)
+[gpt62sol] 10/40 items, spend $0.625 of $3.00
+[gpt62sol] 20/40 items, spend $1.137 of $3.00
+[gpt62sol] 30/40 items, spend $1.703 of $3.00
+[gpt62sol] 40/40 items, spend $2.130 of $3.00
+[gpt62sol] done 40/40 items, spend $2.130

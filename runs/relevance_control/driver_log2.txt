@@ -1,0 +1,5 @@
+[sonnet] launch 20261229T203352 planned 360 done 43 todo 317 cap 4.0 cfg ok
+[sonnet] after 100 calls: spend 0.624, projection 1.98 vs cap 4.0
+[sonnet] finished launch 20261229T203352, spend 1.961
+lock runs\relevance_control\LOCK_flash exists
+DRIVER_DONE

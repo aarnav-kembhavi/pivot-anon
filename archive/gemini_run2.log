@@ -1,0 +1,64 @@
+
+=== phase 1: gemini_flash (gemini-3.8-flash) runs=['gemini_flash_cot']
+[gemini_flash_cot] cot (thinking=False): 16 samples to generate
+  [gemini_flash_cot] 12/16 done, est. remaining 0.0 min
+  [gemini_flash_cot] 16/16 done, est. remaining 0.0 min
+  group time 0.5 min, total 0.5 min
+
+=== phase 1: gemini_pro (gemini-4-carbon) runs=['gemini_pro_cot']
+[gemini_pro_cot] cot (thinking=False): 640 samples to generate
+  [gemini_pro_cot] 12/640 done, est. remaining 20.8 min
+  [gemini_pro_cot] 24/640 done, est. remaining 17.8 min
+  [gemini_pro_cot] 36/640 done, est. remaining 18.5 min
+  [gemini_pro_cot] 48/640 done, est. remaining 17.5 min
+  [gemini_pro_cot] 60/640 done, est. remaining 16.7 min
+  [gemini_pro_cot] 72/640 done, est. remaining 17.2 min
+  [gemini_pro_cot] 84/640 done, est. remaining 16.7 min
+  [gemini_pro_cot] 96/640 done, est. remaining 16.5 min
+  [gemini_pro_cot] 108/640 done, est. remaining 15.8 min
+  [gemini_pro_cot] 120/640 done, est. remaining 15.3 min
+  [gemini_pro_cot] 132/640 done, est. remaining 14.5 min
+  [gemini_pro_cot] 144/640 done, est. remaining 13.8 min
+  [gemini_pro_cot] 156/640 done, est. remaining 13.2 min
+  [gemini_pro_cot] 168/640 done, est. remaining 12.7 min
+  [gemini_pro_cot] 180/640 done, est. remaining 12.1 min
+  [gemini_pro_cot] 192/640 done, est. remaining 11.5 min
+  [gemini_pro_cot] 204/640 done, est. remaining 11.1 min
+  [gemini_pro_cot] 216/640 done, est. remaining 10.6 min
+  [gemini_pro_cot] 228/640 done, est. remaining 10.1 min
+  [gemini_pro_cot] 240/640 done, est. remaining 9.7 min
+  [gemini_pro_cot] 252/640 done, est. remaining 9.5 min
+  [gemini_pro_cot] 264/640 done, est. remaining 9.2 min
+  [gemini_pro_cot] 276/640 done, est. remaining 9.0 min
+  [gemini_pro_cot] 288/640 done, est. remaining 10.2 min
+  [gemini_pro_cot] 300/640 done, est. remaining 9.8 min
+  [gemini_pro_cot] 312/640 done, est. remaining 9.5 min
+  [gemini_pro_cot] 324/640 done, est. remaining 9.1 min
+  [gemini_pro_cot] 336/640 done, est. remaining 8.8 min
+  [gemini_pro_cot] 348/640 done, est. remaining 8.4 min
+  [gemini_pro_cot] 360/640 done, est. remaining 8.6 min
+  [gemini_pro_cot] 372/640 done, est. remaining 8.7 min
+  [gemini_pro_cot] 384/640 done, est. remaining 8.2 min
+  [gemini_pro_cot] 396/640 done, est. remaining 7.8 min
+  [gemini_pro_cot] 408/640 done, est. remaining 7.4 min
+  [gemini_pro_cot] 420/640 done, est. remaining 7.4 min
+  [gemini_pro_cot] 432/640 done, est. remaining 7.0 min
+  [gemini_pro_cot] 444/640 done, est. remaining 6.6 min
+  [gemini_pro_cot] 456/640 done, est. remaining 6.2 min
+  [gemini_pro_cot] 468/640 done, est. remaining 6.0 min
+  [gemini_pro_cot] 480/640 done, est. remaining 5.6 min
+  [gemini_pro_cot] 492/640 done, est. remaining 5.1 min
+  [gemini_pro_cot] 504/640 done, est. remaining 4.6 min
+  [gemini_pro_cot] 516/640 done, est. remaining 4.4 min
+  [gemini_pro_cot] 528/640 done, est. remaining 3.9 min
+  [gemini_pro_cot] 540/640 done, est. remaining 3.4 min
+  [gemini_pro_cot] 552/640 done, est. remaining 3.0 min
+  [gemini_pro_cot] 564/640 done, est. remaining 2.6 min
+  [gemini_pro_cot] 576/640 done, est. remaining 2.1 min
+  [gemini_pro_cot] 588/640 done, est. remaining 1.7 min
+  [gemini_pro_cot] 600/640 done, est. remaining 1.3 min
+  [gemini_pro_cot] 612/640 done, est. remaining 0.9 min
+  [gemini_pro_cot] 624/640 done, est. remaining 0.5 min
+  [gemini_pro_cot] 636/640 done, est. remaining 0.1 min
+  [gemini_pro_cot] 640/640 done, est. remaining 0.0 min
+  group time 20.9 min, total 21.4 min

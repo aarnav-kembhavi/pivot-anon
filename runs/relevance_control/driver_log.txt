@@ -1,0 +1,9 @@
+[flash] launch 20261229T203316 planned 360 done 0 todo 5 cap 2.5 cfg ok
+[flash] finished launch 20261229T203316, spend 0.011
+[sonnet] launch 20261229T203328 planned 360 done 5 todo 355 cap 4.0 cfg ok
+[sonnet] after 100 calls: spend 0.624, projection 2.22 vs cap 4.0
+[sonnet] finished launch 20261229T203328, spend 2.211
+[flash] launch 20261229T203640 planned 360 done 5 todo 355 cap 2.5 cfg ok
+[flash] after 100 calls: spend 0.247, projection 0.88 vs cap 2.5
+[flash] finished launch 20261229T203640, spend 0.930
+DRIVER_DONE

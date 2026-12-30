@@ -1,0 +1,47 @@
+[opus] batch done: 50 pairs screened, spend $2.479
+[opus] batch done: 100 pairs screened, spend $4.816
+[opus] batch done: 150 pairs screened, spend $7.168
+Traceback (most recent call last):
+  File "<repo>\screen.py", line 269, in <module>
+    run(a)
+  File "<repo>\screen.py", line 202, in run
+    for rec in ex.map(one, jobs):
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\screen.py", line 142, in one
+    txt = robust(call, None, user)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\screen.py", line 105, in robust
+    return call(system, user)
+           ^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 106, in __call__
+    r = self.client.messages.create(**kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\screen.py", line 97, in cr
+    r = orig(*a, **k); tl.served = getattr(r, "model", None); return r
+        ^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\_utils\_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\resources\messages\messages.py", line 1009, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\_base_client.py", line 1535, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\Python\Python312\site-packages\anthropic\_base_client.py", line 1194, in request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtaKPvz4aj5SDzLP1KNu'}

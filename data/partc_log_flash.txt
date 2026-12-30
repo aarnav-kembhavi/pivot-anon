@@ -1,0 +1,3 @@
+[flash] NOTE2 byte identical to the dose REAL cell for 30 item x X combinations, reusing the dose answers
+[flash] 15 B2 items, new calls 180, estimate USD 0.31, cap 1.5
+[flash] done 15/15 items, spend $0.348

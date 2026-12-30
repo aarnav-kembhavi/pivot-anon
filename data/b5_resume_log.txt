@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+qwenon_pin | 12 | 15 | 3 | 30 | 720 | 0.0014 (screening average) | 1.02
+TOTAL estimated USD 1.02 (limit 20)
+[qwenon_pin] 10/30 items, spend $0.881 of $3.40
+[qwenon_pin] 20/30 items, spend $2.164 of $3.40
+[qwenon_pin] STOPPED by cap: spend cap reached: $3.21 of $3.40 (7 in flight, max $0.024 per call)
+[qwenon_pin] done 28/30 items, spend $3.226

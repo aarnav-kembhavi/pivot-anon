@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+qwenon | 15 | 15 | 1 | 31 | 744 | 0.0014 (screening average) | 1.01
+TOTAL estimated USD 1.01 (limit 20)
+[qwenon] 10/31 items, spend $0.843 of $6.00
+[qwenon] 20/31 items, spend $2.311 of $6.00
+[qwenon] 30/31 items, spend $3.368 of $6.00
+[qwenon] done 31/31 items, spend $3.404

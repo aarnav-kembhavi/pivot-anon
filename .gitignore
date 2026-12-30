@@ -17,3 +17,11 @@ data/**/dry/
 
 !archive/**/*.log
 data/frozen/mp_src/
+
+# regenerable scan outputs (11 MB each, copies of raw-file text)
+data/doubt/candidates.jsonl
+data/doubt/candidates2.jsonl
+
+# local key helpers (read the saved transcript): never part of the anonymous repo
+run_with_keys.sh
+run_with_keys_usr.sh

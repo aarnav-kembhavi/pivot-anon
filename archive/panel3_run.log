@@ -1,0 +1,82 @@
+[haiku] stage 1: 0 pairs free, stage-1 cap $0.25, alloc $1.0
+  stage 1: 6/150 spend $0.002
+  stage 1: 12/150 spend $0.004
+  stage 1: 18/150 spend $0.006
+  stage 1: 24/150 spend $0.008
+  stage 1: 30/150 spend $0.010
+  stage 1: 36/150 spend $0.012
+  stage 1: 42/150 spend $0.014
+  stage 1: 48/150 spend $0.016
+  stage 1: 54/150 spend $0.019
+  stage 1: 60/150 spend $0.020
+  stage 1: 66/150 spend $0.022
+  stage 1: 72/150 spend $0.025
+  stage 1: 78/150 spend $0.027
+  stage 1: 84/150 spend $0.029
+  stage 1: 90/150 spend $0.031
+  stage 1: 96/150 spend $0.034
+  stage 1: 102/150 spend $0.036
+  stage 1: 108/150 spend $0.038
+  stage 1: 114/150 spend $0.039
+  stage 1: 120/150 spend $0.042
+  stage 1: 126/150 spend $0.044
+  stage 1: 132/150 spend $0.046
+  stage 1: 138/150 spend $0.048
+  stage 1: 144/150 spend $0.050
+  stage 1: 150/150 spend $0.053
+[haiku] stage 1 done: 150 pairs, predicted F2 50, F2m 70, flip items 60, controls 25, spend $0.053
+  stage 2: 5/85 units, spend $0.064
+Traceback (most recent call last):
+  File "<repo>\panel3.py", line 521, in <module>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+  File "<repo>\panel3.py", line 521, in <lambda>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+                    ^^^^^^
+  File "<repo>\panel3.py", line 260, in run
+    if not execute(jobs):
+           ^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 203, in execute
+    for rec in ex.map(do, jobs):
+               ^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 191, in do
+    txt = caller(system, user)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 90, in __call__
+    self.spend.check()
+  File "<repo>\panel3.py", line 77, in check
+    tot = sum(json.load(open(p))["total"] for p in self.siblings if Path(p).exists())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 77, in <genexpr>
+    tot = sum(json.load(open(p))["total"] for p in self.siblings if Path(p).exists())
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[sonnet] stage 1: 0 pairs free, stage-1 cap $1.25, alloc $5.0
+  stage 1: 6/150 spend $0.046
+  stage 1: 12/150 spend $0.095
+  stage 1: 18/150 spend $0.135
+  stage 1: 24/150 spend $0.173

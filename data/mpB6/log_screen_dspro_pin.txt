@@ -1,0 +1,9 @@
+[dspro_pin] batch done: 51 pairs screened, spend $0.117
+[dspro_pin] batch done: 101 pairs screened, spend $0.232
+[dspro_pin] batch done: 151 pairs screened, spend $0.350
+[dspro_pin] batch done: 200 pairs screened, spend $0.460
+[dspro_pin] reached 200 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+dspro_pin | 200 | 141 | 25 | 65 | 4 | 0.46 | 0.002 | 160 (B1 is binding) | 0.37 | 0.43 | 0.55

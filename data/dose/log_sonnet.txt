@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+sonnet | 15 | 15 | 0 | 30 | 720 | 0.0036 (degraded screening average) | 2.60
+TOTAL estimated USD 2.60 (limit 20)
+[sonnet] 10/30 items, spend $1.193 of $3.00
+[sonnet] 20/30 items, spend $2.425 of $3.00
+[sonnet] STOPPED by cap: vendor cap reached 3.01
+[sonnet] done 22/30 items, spend $2.834

@@ -1,0 +1,5 @@
+sonnet existing: 2729 answers, 664 to code, spend so far $10.71 of 25.0
+  200/664 coded, spend $11.73
+  400/664 coded, spend $12.78
+  600/664 coded, spend $13.81
+sonnet existing: coded 664, spend now $14.149 of 25.0

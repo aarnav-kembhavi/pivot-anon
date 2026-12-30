@@ -1,0 +1,41 @@
+[opus] batch done: 20 pairs screened, spend $0.979
+[opus] reached 20 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 20 | 17 | 2 | 11 | 0 | 0.98 | 0.049 | 200 (B1 is binding) | 9.79 | 2.91 | 11.74
+[opus] batch done: 40 pairs screened, spend $1.877
+[opus] reached 40 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 40 | 33 | 2 | 18 | 0 | 1.88 | 0.047 | 400 (B1 is binding) | 18.77 | 5.42 | 11.26
+[opus] batch done: 60 pairs screened, spend $2.915
+[opus] reached 60 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 60 | 49 | 4 | 31 | 0 | 2.92 | 0.049 | 300 (B1 is binding) | 14.58 | 8.33 | 11.66
+[opus] batch done: 80 pairs screened, spend $3.922
+[opus] reached 80 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 80 | 65 | 5 | 40 | 0 | 3.92 | 0.049 | 320 (B1 is binding) | 15.69 | 8.58 | 11.76
+[opus] batch done: 100 pairs screened, spend $4.936
+[opus] reached 100 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 100 | 80 | 8 | 45 | 0 | 4.94 | 0.049 | 250 (B1 is binding) | 12.34 | 8.64 | 11.85
+[opus] batch done: 120 pairs screened, spend $5.943
+[opus] reached 120 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 120 | 93 | 13 | 53 | 0 | 5.94 | 0.050 | 185 (B1 is binding) | 9.14 | 8.67 | 11.89
+[opus] STOPPED by cost cap: spend cap reached: $6.77 of $7.00 (7 in flight, max $0.029 per call)
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+opus | 139 | 108 | 17 | 59 | 0 | 6.86 | 0.049 | 164 (B1 is binding) | 8.08 | 8.64 | 11.85

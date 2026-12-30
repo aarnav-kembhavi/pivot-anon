@@ -1,0 +1,8 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+qwen_pin | 15 | 15 | 10 | 40 | 160 | 0.0012 (screening average) | 0.19
+TOTAL estimated USD 0.19 (limit 20)
+[qwen_pin] 10/40 items, spend $0.126 of $0.50
+[qwen_pin] 20/40 items, spend $0.223 of $0.50
+[qwen_pin] 30/40 items, spend $0.346 of $0.50
+[qwen_pin] 40/40 items, spend $0.453 of $0.50
+[qwen_pin] done 40/40 items, spend $0.453

@@ -1,0 +1,3 @@
+245ab9874ac5ef23e1da59420cc69bef067820aebbb457732caaadc0c10f84fc *prereg/reveal_plan.md 2026-12-21T13:29:36Z reveal preregistration, before any paid call
+8b2138129ba5ea0751ae616d39ca6f09b9d9c98b345b325a72265776248072c3 *data/reveal/items.json 2026-12-21T13:29:36Z frozen reveal items
+ee91654f72c66065cc79f86e668fc12ea3b28c2d91123cdadf43852cd3cfb52f *reveal.py 2026-12-21T13:29:36Z reveal.py code at prereg time

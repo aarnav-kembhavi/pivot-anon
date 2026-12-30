@@ -1,0 +1,35 @@
+{
+ "H": {
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "optimal": 60,
+  "valid": 60,
+  "calls": 60,
+  "truncated": 0,
+  "invalid": 0,
+  "cells": 40,
+  "pooled": 1.0
+ },
+ "R": {
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "optimal": 60,
+  "valid": 60,
+  "calls": 60,
+  "truncated": 0,
+  "invalid": 0,
+  "cells": 40,
+  "pooled": 1.0
+ },
+ "R_minus_H": [
+  0.0,
+  0.0,
+  0.0
+ ]
+}

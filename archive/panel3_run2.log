@@ -1,0 +1,435 @@
+[haiku] stage 1: 150 pairs free, stage-1 cap $0.25, alloc $1.0
+[haiku] stage 1 done: 150 pairs, predicted F2 50, F2m 70, flip items 60, controls 25, spend $0.068
+  stage 2: 5/85 units, spend $0.068
+  stage 2: 10/85 units, spend $0.081
+  stage 2: 15/85 units, spend $0.094
+  stage 2: 20/85 units, spend $0.109
+  stage 2: 25/85 units, spend $0.122
+  stage 2: 30/85 units, spend $0.143
+  stage 2: 35/85 units, spend $0.162
+  stage 2: 40/85 units, spend $0.173
+  stage 2: 45/85 units, spend $0.193
+  stage 2: 50/85 units, spend $0.209
+  stage 2: 55/85 units, spend $0.223
+  stage 2: 60/85 units, spend $0.237
+  stage 2: 65/85 units, spend $0.253
+  stage 2: 70/85 units, spend $0.270
+  stage 2: 75/85 units, spend $0.287
+  stage 2: 80/85 units, spend $0.304
+  stage 2: 85/85 units, spend $0.319
+[haiku] done: 85/85 units, spend $0.319
+[sonnet] stage 1: 29 pairs free, stage-1 cap $1.25, alloc $5.0
+  stage 1: 6/121 spend $0.249
+  stage 1: 12/121 spend $0.306
+  stage 1: 18/121 spend $0.355
+  stage 1: 24/121 spend $0.404
+  stage 1: 30/121 spend $0.448
+  stage 1: 36/121 spend $0.482
+  stage 1: 42/121 spend $0.538
+  stage 1: 48/121 spend $0.576
+  stage 1: 54/121 spend $0.616
+  stage 1: 60/121 spend $0.665
+  stage 1: 66/121 spend $0.714
+  stage 1: 72/121 spend $0.763
+  stage 1: 78/121 spend $0.816
+  stage 1: 84/121 spend $0.861
+  stage 1: 90/121 spend $0.908
+  stage 1: 96/121 spend $0.954
+  stage 1: 102/121 spend $0.994
+  stage 1: 108/121 spend $1.046
+  stage 1: 114/121 spend $1.100
+  stage 1: 120/121 spend $1.153
+  stage 1: 126/121 spend $1.164
+[sonnet] stage 1 done: 150 pairs, predicted F2 43, F2m 50, flip items 60, controls 25, spend $1.164
+  stage 2: 5/85 units, spend $1.477
+  stage 2: 10/85 units, spend $1.853
+  stage 2: 15/85 units, spend $2.230
+  stage 2: 20/85 units, spend $2.524
+  stage 2: 25/85 units, spend $2.883
+  stage 2: 30/85 units, spend $3.304
+  stage 2: 35/85 units, spend $3.597
+  stage 2: 40/85 units, spend $3.963
+  stage 2: 45/85 units, spend $4.216
+  stage 2: 50/85 units, spend $4.533
+  stage 2: 55/85 units, spend $4.839
+[sonnet] allocation exhausted before unit flip 145; stopping
+[sonnet] done: 56/85 units, spend $4.963
+[opus] stage 1: 0 pairs free, stage-1 cap $1.75, alloc $7.0
+  stage 1: 6/150 spend $0.116
+  stage 1: 12/150 spend $0.223
+  stage 1: 18/150 spend $0.326
+  stage 1: 24/150 spend $0.415
+  stage 1: 30/150 spend $0.522
+  stage 1: 36/150 spend $0.620
+  stage 1: 42/150 spend $0.756
+  stage 1: 48/150 spend $0.842
+  stage 1: 54/150 spend $0.954
+  stage 1: 60/150 spend $1.031
+  stage 1: 66/150 spend $1.106
+  stage 1: 72/150 spend $1.237
+  stage 1: 78/150 spend $1.336
+  stage 1: 84/150 spend $1.413
+  stage 1: 90/150 spend $1.552
+  stage 1: 96/150 spend $1.661
+  stage 1: 102/150 spend $1.786
+[opus] stage 1 done: 102 pairs, predicted F2 29, F2m 35, flip items 60, controls 25, spend $1.786
+Traceback (most recent call last):
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 96, in handle_request
+    raise exc
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 76, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 119, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_backends\sync.py", line 204, in connect_tcp
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>\.venv\Lib\site-packages\anthropic\_base_client.py", line 1552, in _attempt_request
+    response = self._client.send(request, stream=True, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>\panel3.py", line 530, in <module>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+  File "<repo>\panel3.py", line 530, in <lambda>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+                    ^^^^^^
+  File "<repo>\panel3.py", line 269, in run
+    if not execute(jobs):
+           ^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 212, in execute
+    for rec in ex.map(do, jobs):
+               ^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 200, in do
+    txt = caller(system, user)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 105, in __call__
+    r = self.client.messages.create(**kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\anthropic\_utils\_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\anthropic\resources\messages\messages.py", line 1279, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\anthropic\_base_client.py", line 1798, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\anthropic\_base_client.py", line 1334, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\anthropic\_base_client.py", line 1368, in _request
+    response, prepared = self._attempt_request(
+                         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\anthropic\_base_client.py", line 1564, in _attempt_request
+    raise self._transport_error(self._make_connection_error(request, err), response) from err
+anthropic.APIConnectionError: Connection to api.anthropic.com failed: [Errno 11001] getaddrinfo failed
+[flash] stage 1: 77 pairs free, stage-1 cap $0.75, alloc $3.0
+Traceback (most recent call last):
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 96, in handle_request
+    raise exc
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 76, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 119, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_backends\sync.py", line 204, in connect_tcp
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>\panel3.py", line 530, in <module>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+  File "<repo>\panel3.py", line 530, in <lambda>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+                    ^^^^^^
+  File "<repo>\panel3.py", line 234, in run
+    if not execute([(p, "F0", "F0", s) for p in chunk for s in (0, 1) if (p, "F0", "F0", s) not in S]):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 212, in execute
+    for rec in ex.map(do, jobs):
+               ^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 200, in do
+    txt = caller(system, user)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 128, in __call__
+    return (self.sys if system else self.plain)(user)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel_judges.py", line 130, in __call__
+    raise last
+  File "<repo>\panel_judges.py", line 121, in __call__
+    r = self.client.models.generate_content(model=MODEL, contents=text, config=self.cfg)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\models.py", line 6183, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\models.py", line 6024, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\models.py", line 4552, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\_api_client.py", line 2386, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\_api_client.py", line 2162, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\_api_client.py", line 2138, in _request_once
+    response = self._httpx_client.send(httpx_request, stream=stream)  # type: ignore[union-attr, arg-type]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [Errno 11001] getaddrinfo failed
+[carbon] stage 1: 40 pairs free, stage-1 cap $1.12, alloc $4.5
+Traceback (most recent call last):
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 96, in handle_request
+    raise exc
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 76, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_sync\connection.py", line 119, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_backends\sync.py", line 204, in connect_tcp
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "<repo>\.venv\Lib\site-packages\httpcore2\_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>\panel3.py", line 530, in <module>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+  File "<repo>\panel3.py", line 530, in <lambda>
+    {"run": lambda: run(a), "judge": lambda: judge(a), "analyze": lambda: analyze(a)}[a.cmd]()
+                    ^^^^^^
+  File "<repo>\panel3.py", line 234, in run
+    if not execute([(p, "F0", "F0", s) for p in chunk for s in (0, 1) if (p, "F0", "F0", s) not in S]):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 212, in execute
+    for rec in ex.map(do, jobs):
+               ^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 200, in do
+    txt = caller(system, user)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel3.py", line 128, in __call__
+    return (self.sys if system else self.plain)(user)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\panel_judges.py", line 130, in __call__
+    raise last
+  File "<repo>\panel_judges.py", line 121, in __call__
+    r = self.client.models.generate_content(model=MODEL, contents=text, config=self.cfg)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\models.py", line 6183, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\models.py", line 6024, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\models.py", line 4552, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\_api_client.py", line 2386, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\_api_client.py", line 2162, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "<repo>\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\google\genai\_api_client.py", line 2138, in _request_once
+    response = self._httpx_client.send(httpx_request, stream=stream)  # type: ignore[union-attr, arg-type]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "<repo>\.venv\Lib\site-packages\httpx2\_transports\default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [Errno 11001] getaddrinfo failed
+ALLDONE

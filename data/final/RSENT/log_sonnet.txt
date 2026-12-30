@@ -1,0 +1,3 @@
+[sonnet] launch 20261223T122751 planned 960 done 5 todo 955 cap 8.5
+[sonnet] after 100 calls: spend 0.669, projection 6.39 vs cap 8.5
+[sonnet] finished launch 20261223T122751, spend 6.313

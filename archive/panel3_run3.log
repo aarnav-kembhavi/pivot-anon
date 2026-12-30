@@ -1,0 +1,64 @@
+[opus] stage 1: 102 pairs free, stage-1 cap $1.75, alloc $7.0
+[opus] stage 1 done: 102 pairs, predicted F2 29, F2m 35, flip items 60, controls 25, spend $2.232
+  stage 2: 5/85 units, spend $2.515
+  stage 2: 10/85 units, spend $3.364
+  stage 2: 15/85 units, spend $4.112
+  stage 2: 20/85 units, spend $4.729
+  stage 2: 25/85 units, spend $5.454
+  stage 2: 30/85 units, spend $6.286
+  stage 2: 35/85 units, spend $6.802
+[opus] allocation exhausted before unit flip 86; stopping
+[opus] done: 36/85 units, spend $6.910
+[flash] stage 1: 77 pairs free, stage-1 cap $0.75, alloc $3.0
+  stage 1: 6/73 spend $0.012
+  stage 1: 12/73 spend $0.021
+  stage 1: 18/73 spend $0.034
+  stage 1: 24/73 spend $0.047
+  stage 1: 30/73 spend $0.060
+  stage 1: 36/73 spend $0.075
+  stage 1: 42/73 spend $0.088
+  stage 1: 48/73 spend $0.105
+  stage 1: 54/73 spend $0.130
+  stage 1: 60/73 spend $0.138
+  stage 1: 66/73 spend $0.149
+  stage 1: 72/73 spend $0.164
+  stage 1: 78/73 spend $0.169
+[flash] stage 1 done: 150 pairs, predicted F2 23, F2m 31, flip items 52, controls 25, spend $0.169
+  stage 2: 5/77 units, spend $0.260
+  stage 2: 10/77 units, spend $0.367
+  stage 2: 15/77 units, spend $0.510
+  stage 2: 20/77 units, spend $0.608
+  stage 2: 25/77 units, spend $0.771
+  stage 2: 30/77 units, spend $0.907
+  stage 2: 35/77 units, spend $1.092
+  stage 2: 40/77 units, spend $1.169
+  stage 2: 45/77 units, spend $1.352
+  stage 2: 50/77 units, spend $1.478
+  stage 2: 55/77 units, spend $1.657
+  stage 2: 60/77 units, spend $1.764
+  stage 2: 65/77 units, spend $1.877
+  stage 2: 70/77 units, spend $1.989
+  stage 2: 75/77 units, spend $2.176
+[flash] done: 77/77 units, spend $2.260
+[carbon] stage 1: 40 pairs free, stage-1 cap $1.12, alloc $4.5
+  stage 1: 6/110 spend $0.086
+  stage 1: 12/110 spend $0.153
+  stage 1: 18/110 spend $0.229
+  stage 1: 24/110 spend $0.293
+  stage 1: 30/110 spend $0.381
+  stage 1: 36/110 spend $0.470
+  stage 1: 42/110 spend $0.533
+  stage 1: 48/110 spend $0.622
+  stage 1: 54/110 spend $0.711
+  stage 1: 60/110 spend $0.773
+  stage 1: 66/110 spend $0.840
+  stage 1: 72/110 spend $0.920
+  stage 1: 78/110 spend $1.025
+  stage 1: 84/110 spend $1.122
+  stage 1: 90/110 spend $1.179
+[carbon] stage 1 done: 130 pairs, predicted F2 10, F2m 25, flip items 35, controls 25, spend $1.179
+  stage 2: 5/60 units, spend $2.358
+  stage 2: 10/60 units, spend $4.267
+[carbon] allocation exhausted before unit flip 79; stopping
+[carbon] done: 11/60 units, spend $4.474
+ALLDONE

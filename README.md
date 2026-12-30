@@ -2,7 +2,7 @@
 
 Code, data, preregistered plans and results for the paper's experiments on one question: **when a language model is told that its vote only matters in some situations, does it reason about being pivotal and update on it, the way Bayes' rule says it should?**
 
-This is an anonymized copy for double-blind review. It contains no author names, no API keys, and a single anonymous commit.
+This is an anonymized copy for double-blind review. It contains no author names, no API keys, and anonymous commits only.
 
 ## The experiments in one paragraph each
 
@@ -28,6 +28,8 @@ This is an anonymized copy for double-blind review. It contains no author names,
 | why a choice was made | `DECISIONS.md` (numbered, in time order) |
 | every run and what it cost | `RESULTS_LEDGER.md`, `data/**/spend_*.json` |
 | the plans, written before the calls | `reports/plans/`, `data/*/analysis_plan*.md`, with SHA-256 lines in `reports/HASH_LOG.md` and `data/*/PLAN_HASH*.txt` |
+| tables whose original script is not kept, and tables that print to the screen | Table 14 (rise in the share voting T from X = 50 to 80) is rebuilt by `analysis/table_audit.py` (the original script is not retained); Tables 7 and 8 (screening) print from `mp_report.py` and `or_report.py` |
+| the supposition sentence tests, the supposition panel test and the relevance control | sentence tests: `real_sentence.py`, `real_sentence3.py`, `x95_step2.py` with `rsent_an.py`, `rsent3_an.py`, `x95_step2_an.py` and `data/final/RSENT/`, `data/final/RSENT3/`, `data/final/X95S2/`; panel test: `fixtest_sent.py`, `fixsent_an.py`, `data/fixtest_sent/`, `reports/plans/FIXTEST_SENTENCE.md`; relevance control: `runs/relevance_control/` (`PLAN.md`, `run.py`, `analyze.py`, `RESULTS.md`, raw outputs) |
 
 ## Layout
 

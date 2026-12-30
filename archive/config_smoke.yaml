@@ -1,0 +1,81 @@
+seed: 0
+grid:
+  p:
+  - 3
+  - 7
+  - 9
+  q:
+  - 1/2
+conditions:
+- H
+- R
+- H_hint
+- Hd
+- Rd
+ev_conditions:
+- EV_H
+- EV_R
+logprob:
+  batch_size: 8
+cot:
+  samples: 2
+  ev_samples: 2
+  temperature: 1.0
+  max_new_tokens: 96
+  max_new_tokens_think: 160
+  batch_size: 8
+  retries: 1
+  forced_batch_size: 2
+delete_hf_cache: false
+models:
+  qwen25_05b:
+    repo: Qwen/Qwen2.5-0.5B-Instruct
+    family: qwen
+    chat: true
+  qwen3_06b:
+    repo: Qwen/Qwen3-0.6B
+    family: qwen3
+    chat: true
+  olmo_base:
+    repo: allenai/OLMo-2-0425-1B
+    family: olmo
+    chat: false
+  olmo_inst:
+    repo: allenai/OLMo-2-0425-1B-Instruct
+    family: olmo
+    chat: true
+runs:
+- name: qwen25_05b_lp
+  model: qwen25_05b
+  mode: logprob
+  display: Qwen2.5 0.5B
+- name: qwen3_06b_lp
+  model: qwen3_06b
+  mode: logprob
+  display: Qwen3 0.6B
+- name: olmo_base_lp
+  model: olmo_base
+  mode: logprob
+  display: OLMo base 1B
+- name: olmo_inst_lp
+  model: olmo_inst
+  mode: logprob
+  display: OLMo inst 1B
+- name: qwen25_05b_cot
+  model: qwen25_05b
+  mode: cot
+  display: Qwen2.5 0.5B
+- name: qwen3_06b_cot_off
+  model: qwen3_06b
+  mode: cot
+  thinking: false
+  display: Qwen3 0.6B off
+- name: olmo_inst_cot
+  model: olmo_inst
+  mode: cot
+  display: OLMo inst 1B
+- name: qwen3_06b_cot_on
+  model: qwen3_06b
+  mode: cot
+  thinking: true
+  display: Qwen3 0.6B on

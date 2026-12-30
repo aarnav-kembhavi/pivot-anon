@@ -1,0 +1,6 @@
+[sonnet] done, holdout cumulative USD 10.88
+[flash] done, holdout cumulative USD 12.90
+after Sonnet and Flash: cumulative USD 12.90
+[gpt62sol] done, holdout cumulative USD 12.90
+FINAL cumulative USD 12.90
+[gpt62sol] done, holdout cumulative USD 15.98

@@ -1,0 +1,15 @@
+haiku existing: 2729 answers, 2729 to code, spend so far $14.15 of 25.0
+  200/2729 coded, spend $14.22
+  400/2729 coded, spend $14.29
+  600/2729 coded, spend $14.37
+  800/2729 coded, spend $14.45
+  1000/2729 coded, spend $14.54
+  1200/2729 coded, spend $14.61
+  1400/2729 coded, spend $14.67
+  1600/2729 coded, spend $14.74
+  1800/2729 coded, spend $14.81
+  2000/2729 coded, spend $14.89
+  2200/2729 coded, spend $14.97
+  2400/2729 coded, spend $15.04
+  2600/2729 coded, spend $15.12
+haiku existing: coded 2729, spend now $15.167 of 25.0

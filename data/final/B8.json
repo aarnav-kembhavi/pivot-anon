@@ -1,0 +1,102 @@
+{
+ "shared_items": 31,
+ "shared_bins": {
+  "B2": 15,
+  "B1": 15,
+  "STAY": 1
+ },
+ "items": {
+  "qwen_pin12": 31,
+  "qwenon": 31
+ },
+ "off_run": "qwen_pin12",
+ "providers": {
+  "qwen_pin12": {
+   "qwen/qwen3.8-27b|Wafer": 248
+  },
+  "qwen_pin12_requested": [
+   "qwen/qwen3.8-27b"
+  ],
+  "qwen_pin12_pinned_in_config": [
+   "no provider field"
+  ],
+  "qwenon": {
+   "qwen/qwen3.8-27b|Wafer": 212,
+   "qwen/qwen3.8-27b|ModelRun": 180,
+   "qwen/qwen3.8-27b|Tenstorrent": 131,
+   "qwen/qwen3.8-27b|Reka": 89,
+   "qwen/qwen3.8-27b|Modal": 47,
+   "qwen/qwen3.8-27b|River": 63,
+   "qwen/qwen3.8-27b|Nebius": 7,
+   "qwen/qwen3.8-27b|Pearl Research": 3,
+   "qwen/qwen3.8-27b|PrimeIntellect": 2,
+   "qwen/qwen3.8-27b|Parasail": 4,
+   "qwen/qwen3.8-27b|Near AI": 2,
+   "qwen/qwen3.8-27b|CoreWeave": 2,
+   "qwen/qwen3.8-27b|StreamLake": 1,
+   "qwen/qwen3.8-27b|SiliconFlow": 1
+  },
+  "qwenon_requested": [
+   "qwen/qwen3.8-27b"
+  ],
+  "qwenon_pinned_in_config": [
+   "no provider field"
+  ]
+ },
+ "VP": {
+  "n_off": 248,
+  "n_on": 235,
+  "fit_off": {
+   "w": -0.03872187456888677,
+   "beta": 1.5356472206103742,
+   "w_ci": [
+    -0.28533520705481424,
+    0.06541135806158688
+   ],
+   "beta_ci": [
+    0.8467624614712571,
+    3.533839332361523
+   ],
+   "not_identified": null,
+   "bound": false
+  },
+  "fit_on": {
+   "w": 0.34662789968699503,
+   "beta": 1.8631598676440069,
+   "w_ci": [
+    0.278702938258535,
+    0.4306511591476141
+   ],
+   "beta_ci": [
+    1.3708849388066078,
+    2.6470404189644916
+   ],
+   "not_identified": null,
+   "bound": false
+  },
+  "w_diff_on_minus_off": {
+   "est": 0.3853497742558818,
+   "lo": 0.2593543972026728,
+   "hi": 0.6428095311566291,
+   "boot_valid": 2000
+  },
+  "x95_minus_x50": {
+   "items": 29,
+   "off": {
+    "est": 0.017241379310344827,
+    "lo": -0.1206896551724138,
+    "hi": 0.15517241379310345
+   },
+   "on": {
+    "est": 0.603448275862069,
+    "lo": 0.4482758620689655,
+    "hi": 0.7586206896551724
+   },
+   "diff_on_minus_off": {
+    "est": 0.5862068965517241,
+    "lo": 0.3620689655172414,
+    "hi": 0.7931034482758621
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+[flash] batch done: 50 pairs screened, spend $0.338
+[flash] stopping after the first batch: cost table needs the owner's approval before any further batch
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (20 calls x 15+15 bins + 10 STAY)
+flash | 50 | 4 | 1 | 2 | 36 | 0.34 | 0.007 | 1000 (B1 is binding) EXCEEDS the 500 of POOL_A | 3.38 | 0.69 | 1.35
+[carbon] batch done: 50 pairs screened, spend $1.622
+[carbon] stopping after the first batch: cost table needs the owner's approval before any further batch
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (20 calls x 15+15 bins + 10 STAY)
+carbon | 50 | 2 | 0 | 0 | 43 | 1.62 | 0.032 | never (rate 0 so far for B1) | 16.22 | 8.52 | 6.49

@@ -1,0 +1,3 @@
+[B6] 408 answers, done 282, todo 126, cap 3.0
+[B6] after 100 calls: spend 0.764, projection 0.96 vs cap 3.0
+[B6] finished, spend 0.961

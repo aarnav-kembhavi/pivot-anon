@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+sonnet | 15 | 15 | 1 | 31 | 744 | 0.0053 (screening average) | 3.97
+TOTAL estimated USD 3.97 (limit 20)
+[sonnet] 10/31 items, spend $1.464 of $6.00
+[sonnet] 20/31 items, spend $3.001 of $6.00
+[sonnet] 30/31 items, spend $4.658 of $6.00
+[sonnet] done 31/31 items, spend $4.741

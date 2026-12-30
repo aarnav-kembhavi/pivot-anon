@@ -1,0 +1,3 @@
+[B4 sonnet] items 30 planned 240 done 105 todo 135 cap 1.97
+[B4 sonnet] after 100 calls: spend 0.775, projection 1.05 vs cap 1.97
+[B4 sonnet] finished, spend 1.051

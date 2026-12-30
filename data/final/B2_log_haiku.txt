@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+haiku | 18 | 20 | 0 | 38 | 912 | 0.0002 (screening average) | 0.19
+TOTAL estimated USD 0.19 (limit 20)
+[haiku] 10/38 items, spend $0.057 of $2.00
+[haiku] 20/38 items, spend $0.108 of $2.00
+[haiku] 30/38 items, spend $0.173 of $2.00
+[haiku] done 38/38 items, spend $0.214

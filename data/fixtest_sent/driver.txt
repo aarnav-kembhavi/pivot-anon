@@ -1,0 +1,26 @@
+[dsflash] launch 20261225T212755 planned 600 done 0 todo 5 cap 0.15
+[dsflash] finished launch 20261225T212755, spend 0.001
+[dsflash] launch 20261225T212759 planned 600 done 5 todo 595 cap 0.15
+[dsflash] after 100 calls: spend 0.008, projection 0.05 vs cap 0.15
+[dsflash] finished launch 20261225T212759, spend 0.037
+[gpt6luna] launch 20261225T213036 planned 600 done 0 todo 5 cap 0.2
+[gpt6luna] finished launch 20261225T213036, spend 0.001
+[gpt6luna] launch 20261225T213039 planned 600 done 5 todo 595 cap 0.2
+[gpt6luna] after 100 calls: spend 0.012, projection 0.07 vs cap 0.2
+[gpt6luna] finished launch 20261225T213039, spend 0.068
+[haiku] launch 20261225T213311 planned 600 done 0 todo 5 cap 0.3
+[haiku] finished launch 20261225T213311, spend 0.001
+[haiku] launch 20261225T213316 planned 600 done 5 todo 595 cap 0.3
+[haiku] after 100 calls: spend 0.024, projection 0.15 vs cap 0.3
+[haiku] finished launch 20261225T213316, spend 0.145
+[flash] launch 20261225T213543 planned 600 done 0 todo 5 cap 2.0
+[flash] finished launch 20261225T213543, spend 0.015
+[flash] launch 20261225T213556 planned 600 done 5 todo 595 cap 2.0
+[flash] after 100 calls: spend 0.300, projection 1.79 vs cap 2.0
+[flash] finished launch 20261225T213556, spend 1.691
+[sonnet] launch 20261225T214404 planned 600 done 0 todo 5 cap 5.0
+[sonnet] finished launch 20261225T214404, spend 0.036
+[sonnet] launch 20261225T214412 planned 600 done 5 todo 595 cap 5.0
+[sonnet] after 100 calls: spend 0.657, projection 3.91 vs cap 5.0
+[sonnet] finished launch 20261225T214412, spend 3.866
+DRIVER_DONE

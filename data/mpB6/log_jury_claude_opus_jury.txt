@@ -1,0 +1,31 @@
+  cost estimate claude_opus (claude-opus-5-5): $0.0107 per call, about $2.45 for claude_opus_jury
+TOTAL ESTIMATE $2.45 vs cap $4.50 (pilot spend so far $0.064)
+
+=== phase 1: claude_opus (claude-opus-5-5) runs=['claude_opus_jury']
+[claude_opus_jury] cot (thinking=False): 200 samples to generate
+  [claude_opus_jury] 8/200 done, est. remaining 5.5 min
+  [claude_opus_jury] 16/200 done, est. remaining 5.8 min
+  [claude_opus_jury] 24/200 done, est. remaining 5.4 min
+  [claude_opus_jury] 32/200 done, est. remaining 4.9 min
+  [claude_opus_jury] 40/200 done, est. remaining 4.5 min
+  [claude_opus_jury] 48/200 done, est. remaining 4.5 min
+  [claude_opus_jury] 56/200 done, est. remaining 4.3 min
+  [claude_opus_jury] 64/200 done, est. remaining 4.2 min
+  [claude_opus_jury] 72/200 done, est. remaining 3.9 min
+  [claude_opus_jury] 80/200 done, est. remaining 3.6 min
+  [claude_opus_jury] 88/200 done, est. remaining 3.2 min
+  [claude_opus_jury] 96/200 done, est. remaining 2.8 min
+  [claude_opus_jury] 104/200 done, est. remaining 2.5 min
+  [claude_opus_jury] 112/200 done, est. remaining 2.2 min
+  [claude_opus_jury] 120/200 done, est. remaining 1.9 min
+  [claude_opus_jury] 128/200 done, est. remaining 1.7 min
+  [claude_opus_jury] 136/200 done, est. remaining 1.5 min
+  [claude_opus_jury] 144/200 done, est. remaining 1.3 min
+  [claude_opus_jury] 152/200 done, est. remaining 1.1 min
+  [claude_opus_jury] 160/200 done, est. remaining 0.9 min
+  [claude_opus_jury] 168/200 done, est. remaining 0.7 min
+  [claude_opus_jury] 176/200 done, est. remaining 0.5 min
+  [claude_opus_jury] 184/200 done, est. remaining 0.3 min
+  [claude_opus_jury] 192/200 done, est. remaining 0.2 min
+  [claude_opus_jury] 200/200 done, est. remaining 0.0 min
+  group time 4.0 min, total 4.1 min

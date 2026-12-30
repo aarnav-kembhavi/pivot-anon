@@ -1,0 +1,27 @@
+[flash_def] 450 calls, spend so far $0.024, cap $10.0
+  40/450 spend $0.12
+  80/450 spend $0.22
+  120/450 spend $0.34
+  160/450 spend $0.40
+  200/450 spend $0.48
+  240/450 spend $0.58
+  280/450 spend $0.65
+  320/450 spend $0.74
+  360/450 spend $0.86
+  400/450 spend $0.95
+  440/450 spend $1.04
+done [flash_def] 450/450 spend $1.041
+[flash_pay] 462 calls, spend so far $1.041, cap $10.0
+  40/462 spend $1.22
+  80/462 spend $1.31
+  120/462 spend $1.50
+  160/462 spend $1.67
+  200/462 spend $1.75
+  240/462 spend $1.89
+  280/462 spend $2.05
+  320/462 spend $2.19
+  360/462 spend $2.37
+  400/462 spend $2.51
+  440/462 spend $2.61
+done [flash_pay] 462/462 spend $2.686
+ALLDONE

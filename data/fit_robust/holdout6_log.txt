@@ -1,0 +1,12 @@
+Opus VP
+Opus REAL
+Haiku VP
+Haiku REAL
+Qwen off Wafer 12k VP
+Qwen off Wafer 12k REAL
+DeepSeek Pro pinned VP
+DeepSeek Pro pinned REAL
+DeepSeek Flash pinned VP
+DeepSeek Flash pinned REAL
+Luna pinned VP
+Luna pinned REAL

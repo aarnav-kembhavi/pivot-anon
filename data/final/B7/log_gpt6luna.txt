@@ -1,0 +1,3 @@
+[B7 gpt6luna] planned 360, done 5, to do now 355, cap 0.15
+[B7 gpt6luna] after 95 calls: spend 0.012, per call 0.0001, projection for 355 calls 0.04 vs cap 0.15
+[B7 gpt6luna] finished; calls in file 360, spend 0.043

@@ -1,0 +1,2 @@
+[flash] 40 items, 160 calls, estimate USD 0.27, cap 2.0
+[flash] done 40/40 items, spend $0.841

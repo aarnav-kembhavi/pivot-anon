@@ -1,0 +1,10 @@
+{
+ "qwen25_05b_lp": 33.7,
+ "qwen3_06b_lp": 45.2,
+ "olmo_base_lp": 74.0,
+ "olmo_inst_lp": 89.7,
+ "qwen25_05b_cot": 86.6,
+ "qwen3_06b_cot_off": 124.6,
+ "olmo_inst_cot": 107.2,
+ "qwen3_06b_cot_on": 310.8
+}

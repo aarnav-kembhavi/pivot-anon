@@ -1,0 +1,2 @@
+[flash] planned 300 done 5 todo 295 cap 2.25
+[flash] after 100 calls: spend 0.498, projection 1.47 vs cap 2.25

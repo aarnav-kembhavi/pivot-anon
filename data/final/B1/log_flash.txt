@@ -1,0 +1,2 @@
+[B1 flash] planned 800, done 5, to do now 795, cap 4.0
+[B1 flash] after 95 calls: spend 0.466, per call 0.0049, projection for 795 calls 3.90 vs cap 4.0

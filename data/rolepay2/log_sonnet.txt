@@ -1,0 +1,2 @@
+[sonnet] 40 items, 160 calls, estimate USD 0.85, cap 3.0
+[sonnet] done 40/40 items, spend $1.067

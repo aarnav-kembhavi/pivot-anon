@@ -1,0 +1,31 @@
+judge | items | rationale items | calls | USD per call (x1.35 for longer prompts) | estimate
+sonnet | 40 | 22 | 532 | 0.0072 (screening average) | 3.83
+flash | 40 | 23 | 538 | 0.0023 (screening average) | 1.23
+gpt62sol | 40 | 20 | 520 | 0.0019 (screening average) | 1.01
+TOTAL estimate USD 6.07 (hard cap 15.0)
+[sonnet] 10/40 items, spend $1.332
+[sonnet] 20/40 items, spend $2.495
+[sonnet] 30/40 items, spend $3.219
+[sonnet] 40/40 items, spend $3.917
+[sonnet] done 40/40 items, spend $3.917
+judge | items | rationale items | calls | USD per call (x1.35 for longer prompts) | estimate
+sonnet | 40 | 22 | 532 | 0.0072 (screening average) | 3.83
+flash | 40 | 23 | 538 | 0.0023 (screening average) | 1.23
+gpt62sol | 40 | 20 | 520 | 0.0019 (screening average) | 1.01
+TOTAL estimate USD 6.07 (hard cap 15.0)
+[flash] 10/40 items, spend $0.390
+[flash] 20/40 items, spend $0.761
+[flash] 30/40 items, spend $0.975
+[flash] 40/40 items, spend $1.176
+[flash] done 40/40 items, spend $1.176
+judge | items | rationale items | calls | USD per call (x1.35 for longer prompts) | estimate
+sonnet | 40 | 22 | 532 | 0.0072 (screening average) | 3.83
+flash | 40 | 23 | 538 | 0.0023 (screening average) | 1.23
+gpt62sol | 40 | 20 | 520 | 0.0019 (screening average) | 1.01
+TOTAL estimate USD 6.07 (hard cap 15.0)
+[gpt62sol] 10/40 items, spend $0.413
+[gpt62sol] 20/40 items, spend $0.825
+[gpt62sol] 30/40 items, spend $1.125
+[gpt62sol] 40/40 items, spend $1.410
+[gpt62sol] done 40/40 items, spend $1.410
+ALLDONE

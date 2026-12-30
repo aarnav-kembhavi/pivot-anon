@@ -1,0 +1,9 @@
+[dsflash] batch done: 50 pairs screened, spend $0.011
+[dsflash] batch done: 100 pairs screened, spend $0.022
+[dsflash] batch done: 150 pairs screened, spend $0.033
+[dsflash] batch done: 200 pairs screened, spend $0.044
+[dsflash] reached 200 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+dsflash | 200 | 115 | 26 | 59 | 10 | 0.04 | 0.000 | 154 (B1 is binding) | 0.03 | 0.05 | 0.05

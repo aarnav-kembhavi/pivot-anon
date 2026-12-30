@@ -1,0 +1,9 @@
+[qwen_pin12] batch done: 51 pairs screened, spend $0.193
+[qwen_pin12] batch done: 101 pairs screened, spend $0.392
+[qwen_pin12] batch done: 151 pairs screened, spend $0.603
+[qwen_pin12] batch done: 200 pairs screened, spend $0.794
+[qwen_pin12] reached 200 pairs
+
+Yield and projected cost (extrapolated from the screened pairs so far; ablation and dose response use the screening average cost per call as the price proxy)
+model | pairs | SWITCH | B1 | B2 | STAY | spent USD | USD/pair | projected pairs to reach 50 SWITCH, 20 B1, 20 B2 | projected screening USD | ablation USD (14 calls x 50 SWITCH + STAY found up to 25) | dose USD (24 calls x 15+15 bins + 10 STAY)
+qwen_pin12 | 200 | 105 | 27 | 47 | 10 | 0.79 | 0.004 | 148 (B1 is binding) | 0.59 | 0.83 | 0.95

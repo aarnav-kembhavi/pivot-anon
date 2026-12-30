@@ -1,0 +1,7 @@
+model | B1 | B2 | STAY | items | calls | USD per call (source) | estimated USD
+dsflash_pin | 15 | 15 | 9 | 39 | 936 | 0.0001 (screening average) | 0.05
+TOTAL estimated USD 0.05 (limit 20)
+[dsflash_pin] 10/39 items, spend $0.014 of $0.30
+[dsflash_pin] 20/39 items, spend $0.026 of $0.30
+[dsflash_pin] 30/39 items, spend $0.041 of $0.30
+[dsflash_pin] done 39/39 items, spend $0.052

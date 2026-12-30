@@ -1,0 +1,12 @@
+{
+ "total": 0.023608908,
+ "by_model": {
+  "deepseek/deepseek-v4-flash": {
+   "usd": 0.023608908,
+   "in": 266122,
+   "out": 46842,
+   "calls": 360
+  }
+ },
+ "max_call": 0.00014382
+}

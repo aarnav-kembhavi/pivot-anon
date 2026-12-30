@@ -1,0 +1,8 @@
+[gpt6luna] 150 items, 600 calls, estimate USD 1.20, cap 1.5
+[gpt6luna] 25/150 items, spend $0.014
+[gpt6luna] 50/150 items, spend $0.027
+[gpt6luna] 75/150 items, spend $0.040
+[gpt6luna] 100/150 items, spend $0.052
+[gpt6luna] 125/150 items, spend $0.065
+[gpt6luna] 150/150 items, spend $0.079
+[gpt6luna] done 150/150 items, spend $0.079

@@ -16,6 +16,7 @@ OR = {
 OR["gpt6luna_pin"] = dict(OR["gpt6luna"], name="GPT-6 Luna (reasoning off, provider pinned OpenAI)", pin="OpenAI")
 OR["dspro_pin"] = dict(OR["dspro"], name="DeepSeek V4 Pro (reasoning off, provider pinned Relace)", pin="Relace")
 OR["qwen_pin"] = dict(OR["qwen"], name="Qwen3.8 27B (reasoning off, provider pinned Wafer)", pin="Wafer")
+OR["qwenon_pin"] = dict(OR["qwenon"], name="Qwen3.8 27B (reasoning on, 12000 tokens, provider pinned Wafer)", pin="Wafer")
 for k, v in OR.items():
     p3.MODELS[k] = dict(vendor="openrouter", alloc=2.0, thinking={"reasoning": v["reasoning"]}, **v)
 

@@ -1,0 +1,15 @@
+records 1620, agree 1620, disagree 0
+('gemini_flash_cot.jsonl', 'EV_H') n 20 optimal rate 1.0
+('gemini_flash_cot.jsonl', 'EV_R') n 36 optimal rate 1.0
+('gemini_flash_cot.jsonl', 'H') n 120 optimal rate 1.0
+('gemini_flash_cot.jsonl', 'H_hint') n 120 optimal rate 1.0
+('gemini_flash_cot.jsonl', 'Hd') n 120 optimal rate 1.0
+('gemini_flash_cot.jsonl', 'R') n 120 optimal rate 1.0
+('gemini_flash_cot.jsonl', 'Rd') n 120 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'EV_H') n 20 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'EV_R') n 20 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'H') n 240 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'H_hint') n 204 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'Hd') n 120 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'R') n 240 optimal rate 1.0
+('gemini_pro_cot.jsonl', 'Rd') n 120 optimal rate 1.0

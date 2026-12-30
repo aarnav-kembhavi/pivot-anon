@@ -1,0 +1,1 @@
+[sonnet] degraded view: 360 calls, spend this run $0.850 (file total $1.302, cap $1.5)

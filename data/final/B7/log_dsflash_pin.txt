@@ -1,0 +1,3 @@
+[B7 dsflash_pin] planned 360, done 5, to do now 355, cap 0.15
+[B7 dsflash_pin] after 95 calls: spend 0.008, per call 0.0001, projection for 355 calls 0.03 vs cap 0.15
+[B7 dsflash_pin] finished; calls in file 360, spend 0.023

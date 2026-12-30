@@ -1,0 +1,8 @@
+[dsflash] 150 items, 600 calls, estimate USD 1.20, cap 1.5
+[dsflash] 25/150 items, spend $0.008
+[dsflash] 50/150 items, spend $0.016
+[dsflash] 75/150 items, spend $0.024
+[dsflash] 100/150 items, spend $0.032
+[dsflash] 125/150 items, spend $0.039
+[dsflash] 150/150 items, spend $0.047
+[dsflash] done 150/150 items, spend $0.047

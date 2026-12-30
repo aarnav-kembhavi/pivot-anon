@@ -1,0 +1,354 @@
+{
+ "sonnet": {
+  "cells": {
+   "JN": {
+    "rate50": 0.0,
+    "rate80_saved": 0.0125,
+    "change": [
+     0.0125,
+     0.0,
+     0.0375
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "JP": {
+    "rate50": 0.0125,
+    "rate80_saved": 0.1125,
+    "change": [
+     0.1,
+     0.025,
+     0.1875
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.0125,
+     0.0,
+     0.0375
+    ]
+   },
+   "VN": {
+    "rate50": 0.0,
+    "rate80_saved": 0.1625,
+    "change": [
+     0.1625,
+     0.075,
+     0.2625
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "VP": {
+    "rate50": 0.05,
+    "rate80_saved": 0.675,
+    "change": [
+     0.625,
+     0.5,
+     0.7375
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 1,
+    "unparsed50": 0,
+    "ci50": [
+     0.05,
+     0.0,
+     0.125
+    ]
+   },
+   "VP+MTB": {
+    "rate50": 0.025,
+    "rate80_saved": 0.5125,
+    "change": [
+     0.4875,
+     0.3625,
+     0.6125
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.025,
+     0.0,
+     0.075
+    ]
+   },
+   "REALpara": {
+    "rate50": 0.025,
+    "rate80_saved": 0.3625,
+    "change": [
+     0.3375,
+     0.2125,
+     0.4625
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.025,
+     0.0,
+     0.075
+    ]
+   },
+   "VPnote": {
+    "rate50": 0.0,
+    "rate80_saved": 0.025,
+    "change": [
+     0.025,
+     0.0,
+     0.075
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "REAL+VP": {
+    "rate50": 0.0125,
+    "rate80_saved": 0.0,
+    "change": [
+     -0.0125,
+     -0.0375,
+     0.0
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.0125,
+     0.0,
+     0.0375
+    ]
+   }
+  },
+  "drift": {
+   "VP": {
+    "saved": 0.675,
+    "rerun": 0.675,
+    "diff": [
+     0.0,
+     -0.1375,
+     0.125
+    ],
+    "calls": 80,
+    "truncated": 1,
+    "unparsed": 0,
+    "flag": false
+   },
+   "VPnote": {
+    "saved": 0.025,
+    "rerun": 0.0125,
+    "diff": [
+     -0.0125,
+     -0.0375,
+     0.0
+    ],
+    "calls": 80,
+    "truncated": 0,
+    "unparsed": 0,
+    "flag": false
+   }
+  }
+ },
+ "flash": {
+  "cells": {
+   "JN": {
+    "rate50": 0.15,
+    "rate80_saved": 0.1125,
+    "change": [
+     -0.0375,
+     -0.15,
+     0.075
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.15,
+     0.0625,
+     0.25
+    ]
+   },
+   "JP": {
+    "rate50": 0.125,
+    "rate80_saved": 0.675,
+    "change": [
+     0.55,
+     0.3875,
+     0.7
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.125,
+     0.0375,
+     0.225
+    ]
+   },
+   "VN": {
+    "rate50": 0.125,
+    "rate80_saved": 0.2625,
+    "change": [
+     0.1375,
+     0.0375,
+     0.2375
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.125,
+     0.05,
+     0.2125
+    ]
+   },
+   "VP": {
+    "rate50": 0.15,
+    "rate80_saved": 0.7,
+    "change": [
+     0.55,
+     0.4125,
+     0.6875
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.15,
+     0.0625,
+     0.25
+    ]
+   },
+   "VP+MTB": {
+    "rate50": 0.21794871794871795,
+    "rate80_saved": 0.6153846153846154,
+    "change": [
+     0.3815789473684211,
+     0.25,
+     0.5135135135135135
+    ],
+    "n_items": 38,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 5,
+    "ci50": [
+     0.21794871794871795,
+     0.10810810810810811,
+     0.3375
+    ]
+   },
+   "REALpara": {
+    "rate50": 0.1875,
+    "rate80_saved": 0.7875,
+    "change": [
+     0.6,
+     0.4625,
+     0.7375
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.1875,
+     0.0875,
+     0.3125
+    ]
+   },
+   "VPnote": {
+    "rate50": 0.1125,
+    "rate80_saved": 0.5125,
+    "change": [
+     0.4,
+     0.2625,
+     0.5375
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.1125,
+     0.0375,
+     0.2
+    ]
+   },
+   "REAL+VP": {
+    "rate50": 0.225,
+    "rate80_saved": 0.35,
+    "change": [
+     0.125,
+     0.0125,
+     0.25
+    ],
+    "n_items": 40,
+    "calls50": 80,
+    "truncated50": 0,
+    "unparsed50": 0,
+    "ci50": [
+     0.225,
+     0.1125,
+     0.35
+    ]
+   }
+  },
+  "drift": {
+   "VP": {
+    "saved": 0.7,
+    "rerun": 0.825,
+    "diff": [
+     0.125,
+     0.0375,
+     0.225
+    ],
+    "calls": 80,
+    "truncated": 0,
+    "unparsed": 0,
+    "flag": true
+   },
+   "VPnote": {
+    "saved": 0.5125,
+    "rerun": 0.5,
+    "diff": [
+     -0.0125,
+     -0.125,
+     0.1
+    ],
+    "calls": 80,
+    "truncated": 0,
+    "unparsed": 0,
+    "flag": false
+   }
+  }
+ }
+}

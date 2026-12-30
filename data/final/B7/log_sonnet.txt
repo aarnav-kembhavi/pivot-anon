@@ -1,0 +1,3 @@
+[B7 sonnet] planned 360, done 5, to do now 355, cap 3.0
+[B7 sonnet] after 95 calls: spend 0.659, per call 0.0069, projection for 355 calls 2.46 vs cap 3.0
+[B7 sonnet] finished; calls in file 360, spend 2.460

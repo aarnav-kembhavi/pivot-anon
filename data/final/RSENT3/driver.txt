@@ -1,0 +1,9 @@
+[qwenon_pin] launch 20261225T195055 planned 240 done 5 todo 235 cap 3.0
+[qwenon_pin] after 100 calls: spend 0.390, projection 0.92 vs cap 3.0
+[qwenon_pin] finished launch 20261225T195055, spend 0.743
+[gpt62sol] launch 20261225T195429 planned 240 done 0 todo 5 cap 1.5
+[gpt62sol] finished launch 20261225T195429, spend 0.015
+[gpt62sol] launch 20261225T195605 planned 240 done 5 todo 235 cap 1.5
+[gpt62sol] after 100 calls: spend 0.272, projection 0.64 vs cap 1.5
+[gpt62sol] finished launch 20261225T195605, spend 0.621
+DRIVER_DONE

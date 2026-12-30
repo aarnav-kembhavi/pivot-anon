@@ -1,0 +1,8 @@
+[haiku] 150 items, 600 calls, estimate USD 0.12, cap 0.5
+[haiku] 25/150 items, spend $0.027
+[haiku] 50/150 items, spend $0.051
+[haiku] 75/150 items, spend $0.076
+[haiku] 100/150 items, spend $0.101
+[haiku] 125/150 items, spend $0.127
+[haiku] 150/150 items, spend $0.152
+[haiku] done 150/150 items, spend $0.152

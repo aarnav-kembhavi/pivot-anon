@@ -1,0 +1,8 @@
+[sonnet] 150 items, 600 calls, estimate USD 2.17, cap 4.0
+[sonnet] 25/150 items, spend $0.680
+[sonnet] 50/150 items, spend $1.324
+[sonnet] 75/150 items, spend $1.980
+[sonnet] 100/150 items, spend $2.630
+[sonnet] 125/150 items, spend $3.308
+[sonnet] 150/150 items, spend $3.976
+[sonnet] done 150/150 items, spend $3.976

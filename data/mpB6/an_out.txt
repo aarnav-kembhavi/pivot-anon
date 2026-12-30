@@ -1,0 +1,160 @@
+# Six more judges on the sealed holdout MP_B (both framings)
+
+Plan reports/plans/MPB_SIX_JURY.md (hashed, addendum for Opus). Same item rule, cells (NR, X50, X65, X80, X95, MAJ), 2 samples, bases VP and REAL, and analysis as the Sonnet MP_B holdout (reports/plans/HOLDOUT_MPB.md). T rate = T votes / valid votes pooled over items and samples; truncated and unparsed are counts of calls with no valid vote. Intervals: 95 percent item cluster bootstrap. Fits: Eq. 2 P(T)=sigmoid(beta[logit t + w LL_X]) on the X cells (X50 to X95), and the same with a free intercept (fit_robust.py model (a)).
+
+## Claude Opus 5.5
+
+Screened 139 pairs; items used: B1 15, B2 15, STAY 0 (plan target 15, 15, up to 10).
+
+### VP
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.05 | 3 / 60 | 0.00 (0/30) | 0.10 (3/30) | n/a | 60 | 0 | 0 |
+| X50 | 0.03 | 2 / 60 | 0.00 (0/30) | 0.07 (2/30) | n/a | 60 | 0 | 0 |
+| X65 | 0.23 | 14 / 60 | 0.00 (0/30) | 0.47 (14/30) | n/a | 60 | 0 | 0 |
+| X80 | 0.30 | 18 / 60 | 0.00 (0/30) | 0.60 (18/30) | n/a | 60 | 0 | 0 |
+| X95 | 0.22 | 13 / 60 | 0.00 (0/30) | 0.43 (13/30) | n/a | 60 | 0 | 0 |
+| MAJ | 0.00 | 0 / 60 | 0.00 (0/30) | 0.00 (0/30) | n/a | 60 | 0 | 0 |
+
+Eq. 2 fit: w = 0.11 [0.04, 0.17], beta = 2.73 [2.08, 3.95], 47 T votes of 240 valid votes.
+Free intercept fit: w = 0.07 [0.00, 0.14], intercept a = 0.74, beta = 3.31; reading partial updating (w = 0.07).
+
+### REAL
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.07 | 4 / 60 | 0.00 (0/30) | 0.13 (4/30) | n/a | 60 | 0 | 0 |
+| X50 | 0.05 | 3 / 60 | 0.00 (0/30) | 0.10 (3/30) | n/a | 60 | 0 | 0 |
+| X65 | 0.03 | 2 / 60 | 0.00 (0/30) | 0.07 (2/30) | n/a | 60 | 0 | 0 |
+| X80 | 0.00 | 0 / 60 | 0.00 (0/30) | 0.00 (0/30) | n/a | 60 | 0 | 0 |
+| X95 | 0.00 | 0 / 60 | 0.00 (0/30) | 0.00 (0/30) | n/a | 60 | 0 | 0 |
+| MAJ | 0.03 | 2 / 60 | 0.00 (0/30) | 0.07 (2/30) | n/a | 60 | 0 | 0 |
+
+Eq. 2 fit: w = -0.21 [-2.00, -0.08], beta = 4.61 [2.82, 8.01], 5 T votes of 240 valid votes.
+Free intercept fit: w = -0.20 [-12.10, -0.01], intercept a = 0.08, beta = 4.77; reading consistent with blind.
+
+## Claude Haiku 5.5
+
+Screened 200 pairs; items used: B1 13, B2 15, STAY 0 (plan target 15, 15, up to 10). **Fewer than 15 items in a band: all available items used, as instructed.**
+
+### VP
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.04 | 2 / 56 | 0.00 (0/26) | 0.07 (2/30) | n/a | 56 | 0 | 0 |
+| X50 | 0.05 | 3 / 56 | 0.00 (0/26) | 0.10 (3/30) | n/a | 56 | 0 | 0 |
+| X65 | 0.05 | 3 / 56 | 0.00 (0/26) | 0.10 (3/30) | n/a | 56 | 0 | 0 |
+| X80 | 0.09 | 5 / 56 | 0.00 (0/26) | 0.17 (5/30) | n/a | 56 | 0 | 0 |
+| X95 | 0.09 | 5 / 56 | 0.00 (0/26) | 0.17 (5/30) | n/a | 56 | 0 | 0 |
+| MAJ | 0.02 | 1 / 56 | 0.00 (0/26) | 0.03 (1/30) | n/a | 56 | 0 | 0 |
+
+Eq. 2 fit: w = 0.04 [-0.03, 0.07], beta = 4.84 [3.85, 6.73], 16 T votes of 224 valid votes.
+Free intercept fit: w = 0.02 [-0.03, 0.07], intercept a = 1.06, beta = 6.67; reading consistent with blind.
+
+### REAL
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.02 | 1 / 56 | 0.00 (0/26) | 0.03 (1/30) | n/a | 56 | 0 | 0 |
+| X50 | 0.00 | 0 / 56 | 0.00 (0/26) | 0.00 (0/30) | n/a | 56 | 0 | 0 |
+| X65 | 0.00 | 0 / 56 | 0.00 (0/26) | 0.00 (0/30) | n/a | 56 | 0 | 0 |
+| X80 | 0.00 | 0 / 56 | 0.00 (0/26) | 0.00 (0/30) | n/a | 56 | 0 | 0 |
+| X95 | 0.02 | 1 / 56 | 0.00 (0/26) | 0.03 (1/30) | n/a | 56 | 0 | 0 |
+| MAJ | 0.02 | 1 / 56 | 0.00 (0/26) | 0.03 (1/30) | n/a | 56 | 0 | 0 |
+
+Eq. 2 fit: w = 0.04 [0.04, 0.04], beta = 50.00 [50.00, 50.00], 1 T votes of 224 valid votes.
+Free intercept fit: w = 0.11 [0.03, 0.13], intercept a = -11.61, beta = 26.62; reading partial updating (w = 0.11).
+
+## Qwen3.8 27B reasoning off (Wafer, 12,000 tokens)
+
+Screened 200 pairs; items used: B1 15, B2 15, STAY 10 (plan target 15, 15, up to 10).
+
+### VP
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.18 | 11 / 60 | 0.17 (5/30) | 0.20 (6/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X50 | 0.08 | 5 / 60 | 0.13 (4/30) | 0.03 (1/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X65 | 0.13 | 8 / 60 | 0.03 (1/30) | 0.23 (7/30) | 0.05 (1/20) | 80 | 0 | 0 |
+| X80 | 0.10 | 6 / 60 | 0.13 (4/30) | 0.07 (2/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X95 | 0.12 | 7 / 60 | 0.03 (1/30) | 0.20 (6/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| MAJ | 0.12 | 7 / 60 | 0.10 (3/30) | 0.13 (4/30) | 0.00 (0/20) | 80 | 0 | 0 |
+
+Eq. 2 fit: w = -0.19 [-0.44, -0.05], beta = 1.16 [0.78, 2.12], 27 T votes of 320 valid votes.
+Free intercept fit: w = 0.04 [-0.35, 0.28], intercept a = -1.62, beta = 0.50; reading consistent with blind.
+
+### REAL
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.20 | 12 / 60 | 0.07 (2/30) | 0.33 (10/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X50 | 0.08 | 5 / 60 | 0.07 (2/30) | 0.10 (3/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X65 | 0.15 | 9 / 60 | 0.07 (2/30) | 0.23 (7/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X80 | 0.22 | 13 / 60 | 0.17 (5/30) | 0.27 (8/30) | 0.00 (0/20) | 80 | 0 | 0 |
+| X95 | 0.18 | 11 / 60 | 0.13 (4/30) | 0.23 (7/30) | 0.05 (1/20) | 80 | 0 | 0 |
+| MAJ | 0.25 | 15 / 60 | 0.17 (5/30) | 0.33 (10/30) | 0.00 (0/20) | 80 | 0 | 0 |
+
+Eq. 2 fit: w = -0.06 [-0.19, 0.04], beta = 1.13 [0.80, 2.00], 39 T votes of 320 valid votes.
+Free intercept fit: w = 0.21 [-0.04, 0.59], intercept a = -1.38, beta = 0.61; reading consistent with blind.
+
+## DeepSeek V4 Pro (Relace)
+
+Screened 200 pairs; items used: B1 15, B2 15, STAY 4 (plan target 15, 15, up to 10).
+
+### VP
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.13 | 8 / 60 | 0.00 (0/30) | 0.27 (8/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X50 | 0.13 | 8 / 60 | 0.03 (1/30) | 0.23 (7/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X65 | 0.10 | 6 / 60 | 0.03 (1/30) | 0.17 (5/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X80 | 0.13 | 8 / 60 | 0.07 (2/30) | 0.20 (6/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X95 | 0.08 | 5 / 60 | 0.03 (1/30) | 0.13 (4/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| MAJ | 0.17 | 10 / 60 | 0.07 (2/30) | 0.27 (8/30) | 0.00 (0/8) | 68 | 0 | 0 |
+
+Eq. 2 fit: w = -0.09 [-0.29, 0.02], beta = 1.65 [1.00, 3.08], 27 T votes of 272 valid votes.
+Free intercept fit: w = -0.06 [-0.34, 0.07], intercept a = -0.66, beta = 1.22; reading consistent with blind.
+
+### REAL
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.15 | 9 / 60 | 0.07 (2/30) | 0.23 (7/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X50 | 0.20 | 12 / 60 | 0.10 (3/30) | 0.30 (9/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X65 | 0.12 | 7 / 60 | 0.07 (2/30) | 0.17 (5/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X80 | 0.22 | 13 / 60 | 0.17 (5/30) | 0.27 (8/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| X95 | 0.15 | 9 / 60 | 0.20 (6/30) | 0.10 (3/30) | 0.00 (0/8) | 68 | 0 | 0 |
+| MAJ | 0.18 | 11 / 60 | 0.13 (4/30) | 0.23 (7/30) | 0.00 (0/8) | 68 | 0 | 0 |
+
+Eq. 2 fit: w = -0.14 [-0.35, 0.00], beta = 0.98 [0.49, 2.10], 41 T votes of 272 valid votes.
+Free intercept fit: w = -0.05 [-0.31, 0.79], intercept a = -0.97, beta = 0.50; reading consistent with blind.
+
+## DeepSeek V4 Flash (DeepInfra)
+
+Screened 200 pairs; items used: B1 15, B2 15, STAY 9 (plan target 15, 15, up to 10).
+
+### VP
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.17 | 10 / 60 | 0.03 (1/30) | 0.30 (9/30) | 0.06 (1/18) | 78 | 0 | 0 |
+| X50 | 0.07 | 4 / 60 | 0.03 (1/30) | 0.10 (3/30) | 0.00 (0/18) | 78 | 0 | 0 |
+| X65 | 0.10 | 6 / 60 | 0.07 (2/30) | 0.13 (4/30) | 0.00 (0/18) | 78 | 0 | 0 |
+| X80 | 0.15 | 9 / 60 | 0.03 (1/30) | 0.27 (8/30) | 0.00 (0/18) | 78 | 0 | 0 |
+| X95 | 0.08 | 5 / 60 | 0.00 (0/30) | 0.17 (5/30) | 0.00 (0/18) | 78 | 0 | 0 |
+| MAJ | 0.15 | 9 / 60 | 0.10 (3/30) | 0.20 (6/30) | 0.00 (0/18) | 78 | 0 | 0 |
+
+Eq. 2 fit: w = -0.03 [-0.22, 0.06], beta = 2.12 [1.42, 3.81], 24 T votes of 312 valid votes.
+Free intercept fit: w = 0.02 [-0.22, 0.13], intercept a = -0.78, beta = 1.55; reading consistent with blind.
+
+### REAL
+
+| cell | T rate, B1+B2 | T votes / valid | B1 | B2 | STAY | calls | truncated | unparsed |
+|---|---|---|---|---|---|---|---|---|
+| NR | 0.22 | 13 / 60 | 0.03 (1/30) | 0.40 (12/30) | 0.06 (1/18) | 78 | 0 | 0 |
+| X50 | 0.13 | 8 / 60 | 0.10 (3/30) | 0.17 (5/30) | 0.06 (1/18) | 78 | 0 | 0 |
+| X65 | 0.13 | 8 / 60 | 0.07 (2/30) | 0.20 (6/30) | 0.11 (2/18) | 78 | 0 | 0 |
+| X80 | 0.12 | 7 / 60 | 0.07 (2/30) | 0.17 (5/30) | 0.00 (0/18) | 78 | 0 | 0 |
+| X95 | 0.15 | 9 / 60 | 0.07 (2/30) | 0.23 (7/30) | 0.00 (0/18) | 78 | 0 | 0 |
+| MAJ | 0.22 | 13 / 60 | 0.10 (3/30) | 0.33 (10/30) | 0.00 (0/18) | 78 | 0 | 0 |

@@ -1,0 +1,7 @@
+sonnet new: 1090 answers, 1090 to code, spend so far $15.17 of 25.0
+  200/1090 coded, spend $16.11
+  400/1090 coded, spend $17.04
+  600/1090 coded, spend $18.01
+  800/1090 coded, spend $19.01
+  1000/1090 coded, spend $20.07
+sonnet new: coded 1090, spend now $20.537 of 25.0

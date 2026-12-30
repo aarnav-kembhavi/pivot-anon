@@ -1,0 +1,3 @@
+sonnet new: 380 answers, 380 to code, spend so far $24.13 of 25.0
+STOPPED by cap: spend cap reached: $24.84 of $25.00 (11 in flight, max $0.013 per call)
+sonnet new: coded 168, spend now $24.895 of 25.0
