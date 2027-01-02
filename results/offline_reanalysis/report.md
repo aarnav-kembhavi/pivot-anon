@@ -1,4 +1,4 @@
-# Exploratory (post hoc) offline re-analysis after review. No model calls. No hashed plan file edited.
+# Exploratory (post hoc) offline re-analysis after the main analyses. No model calls. No hashed plan file edited.
 
 Intervals: 95% cluster bootstrap, 2000 resamples, fixed seeds, clusters = prompt groups (items sharing a prompt are resampled together). Every result is reported whatever its direction.
 

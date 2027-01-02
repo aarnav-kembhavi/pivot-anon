@@ -1,6 +1,6 @@
-"""EXPLORATORY (post hoc) offline re-analysis requested after review. NO model or API calls, no keys read.
-No hashed plan file is edited. Run from the repo root:  PYTHONPATH=. python -W ignore analysis/review_reanalysis.py
-Outputs: results/review_reanalysis/report.md (+ json). 95% intervals: cluster bootstrap, 2,000 resamples, fixed seeds.
+"""EXPLORATORY (post hoc) offline re-analysis run after the main analyses. NO model or API calls, no keys read.
+No hashed plan file is edited. Run from the repo root:  PYTHONPATH=. python -W ignore analysis/offline_reanalysis.py
+Outputs: results/offline_reanalysis/report.md (+ json). 95% intervals: cluster bootstrap, 2,000 resamples, fixed seeds.
 Clusters = prompt groups (items that share a prompt are resampled together; this contains item resampling and is the convention used elsewhere in the project)."""
 import itertools, json, collections, sys
 from pathlib import Path
@@ -8,7 +8,7 @@ import numpy as np
 sys.path.insert(0, ".")
 import theory_check as tc
 
-OUT = Path("results/review_reanalysis"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = Path("results/offline_reanalysis"); OUT.mkdir(parents=True, exist_ok=True)
 NB = 2000; SEED = 20261901; L = []; RES = {}
 def P(*a): L.append("\n".join(str(x) for x in a))
 def fci(t, d=3): return f"{t[0]:+.{d}f} [{t[1]:+.{d}f}, {t[2]:+.{d}f}]"
@@ -70,7 +70,7 @@ def lpm(rows_by_judge):
     for g in range(G):
         s = Xd[cl_id == g].T @ u[cl_id == g]; meat += np.outer(s, s)
     V = XtXi @ meat @ XtXi * G / (G - 1); se = np.sqrt(np.diag(V)); return b, se, len(Y), G
-P("# Exploratory (post hoc) offline re-analysis after review. No model calls. No hashed plan file edited.", "",
+P("# Exploratory (post hoc) offline re-analysis after the main analyses. No model calls. No hashed plan file edited.", "",
   f"Intervals: 95% cluster bootstrap, {NB} resamples, fixed seeds, clusters = prompt groups (items sharing a prompt are resampled together). Every result is reported whatever its direction.", "")
 P("## 1. Prompt-by-X interaction (primary measure): (voting rise X50 to X80) minus (judging rise X50 to X80)", "",
   "Runs: exactly those behind Table 14 (B1+B2 items only, X50 and X80 cells; main = MP_A runs with pinned DeepSeek Pro, Qwen off VP from the pinned 12,000 token run and REAL from the pinned 3,000 token run; holdout = MP_B). VP = voting prompt, REAL = judging prompt. "

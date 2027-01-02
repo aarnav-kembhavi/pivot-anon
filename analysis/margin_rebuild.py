@@ -1,6 +1,6 @@
 """Appendix M margin table (tab:margin) and pivotal posterior by rater agreement, rebuilt with 10,000 item-cluster resamples. NO API calls.
-Same code as sections 2 and 3 of analysis/review_reanalysis.py (copied lines 107-215, unchanged except NB and the output paths); clusters = prompt groups (items sharing a user prompt are resampled together).
-Fixed seed 20261901 (the seed of review_reanalysis.py): the panel draws use SEED + 7 and the posterior draws SEED + 11, so the first 2,000 resamples are the same draws as in the paper's table.
+Same code as sections 2 and 3 of analysis/offline_reanalysis.py (copied lines 107-215, unchanged except NB and the output paths); clusters = prompt groups (items sharing a user prompt are resampled together).
+Fixed seed 20261901 (the seed of offline_reanalysis.py): the panel draws use SEED + 7 and the posterior draws SEED + 11, so the first 2,000 resamples are the same draws as in the paper's table.
 Run from the repo root:  PYTHONPATH=. python -W ignore analysis/margin_rebuild.py   -> results/margin_rebuild/report.md and tab_margin.md"""
 import itertools, json, collections, sys
 from pathlib import Path

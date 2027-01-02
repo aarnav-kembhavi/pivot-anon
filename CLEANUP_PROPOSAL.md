@@ -1,6 +1,6 @@
 # Cleanup proposal (nothing has been moved or deleted)
 
-Classes: KEEP = current scripts, plans, hashes, frozen data, raw outputs behind any ledger row, ledger, review bundle script. ARCHIVE = moved to archive/ with the same relative path (not deleted). DELETE = caches, temp files and duplicates that can be regenerated. Raw outputs cited by a ledger row are never deleted.
+Classes: KEEP = current scripts, plans, hashes, frozen data, raw outputs behind any ledger row, ledger, bundle script. ARCHIVE = moved to archive/ with the same relative path (not deleted). DELETE = caches, temp files and duplicates that can be regenerated. Raw outputs cited by a ledger row are never deleted.
 
 | path | size | last modified | class | needed by (ledger row or current script) or reason |
 |---|---|---|---|---|
@@ -31,9 +31,9 @@ Classes: KEEP = current scripts, plans, hashes, frozen data, raw outputs behind 
 | `RESULTS.md` | 22.6 KB | 2026-12-06 | KEEP | report of rows pilot-* |
 | `PANEL_RESULTS.md` | 25.2 KB | 2026-12-07 | KEEP | report of rows panel-run1 to 3 |
 | `MORNING.md` | 1.4 KB | 2026-12-06 | KEEP | status note, to be rewritten (one page) |
-| `panel_prompts_exact.md` | 5.9 KB | 2026-12-07 | KEEP | exact panel prompts; in the review bundle |
-| `prompts_examples.md` | 6.5 KB | 2026-12-06 | KEEP | puzzle prompt examples; in the review bundle |
-| `close_calls.md` | 5.5 KB | 2026-12-07 | KEEP | close call examples; in the review bundle |
+| `panel_prompts_exact.md` | 5.9 KB | 2026-12-07 | KEEP | exact panel prompts; in the code release |
+| `prompts_examples.md` | 6.5 KB | 2026-12-06 | KEEP | puzzle prompt examples; in the code release |
+| `close_calls.md` | 5.5 KB | 2026-12-07 | KEEP | close call examples; in the code release |
 | `figs` | 1.7 MB | 2026-12-10 | KEEP | figures cited by RESULTS.md and PANEL_RESULTS.md (fig12 will come from dose.py) |
 | `ref` | 596.6 KB | 2026-12-06 | KEEP | paper appendix used to check the grid |
 | `data/raw` | 8.6 MB | 2026-12-10 | KEEP | raw output of rows pilot-* and puzzles-* |
@@ -75,7 +75,7 @@ Classes: KEEP = current scripts, plans, hashes, frozen data, raw outputs behind 
 | `traces_check.md` | 39.2 KB | 2026-12-06 | ARCHIVE | old trace check dump |
 | `panel_traces_check2.md` | 19.5 KB | 2026-12-06 | ARCHIVE | old trace check dump |
 | `panel_traces_check3.md` | 23.4 KB | 2026-12-07 | ARCHIVE | old trace check dump |
-| `ablation_prompts_item2668.md` | 14.2 KB | 2026-12-10 | ARCHIVE | earlier prompts for owner approval; regenerable (`ablation.py show`) and in the review bundle |
+| `ablation_prompts_item2668.md` | 14.2 KB | 2026-12-10 | ARCHIVE | earlier prompts for owner approval; regenerable (`ablation.py show`) and in the code release |
 | `gemini_run.log` | 5.2 KB | 2026-12-06 | ARCHIVE | driver log of row pilot-gemini-cot |
 | `gemini_run2.log` | 3.5 KB | 2026-12-06 | ARCHIVE | driver log of row pilot-gemini-cot |
 | `ctrl_run.log` | 954 B | 2026-12-06 | ARCHIVE | driver log of controls run |

@@ -1,7 +1,7 @@
-"""W2: threshold baseline for the supposition panel test (data/fixtest_sent, first sample s=0, five judges, ten three-judge panels). No API calls.
+"""threshold baseline for the supposition panel test (data/fixtest_sent, first sample s=0, five judges, ten three-judge panels). No API calls.
 Plain arm: each judge's vote is replaced by 'vote U if its stated P(U better) > c', one common c for all judges and items, chosen so the pooled share
 of votes for U (over complete items x 5 judges) is as close as possible to the pooled share in the sentence arm (credences are integers, so the match is approximate; the achieved share is printed).
-Panel rules as in analysis/review_reanalysis.py: unanimity approves U iff all 3 vote U; majority iff >=2; panel is correct when it agrees with the human majority.
+Panel rules as in analysis/offline_reanalysis.py: unanimity approves U iff all 3 vote U; majority iff >=2; panel is correct when it agrees with the human majority.
 Wrong approvals = panel approves U on pairs whose human majority is the other response; wrong rejections = panel rejects U on pairs whose majority is U.
 Averaged over the 10 panels per item. Bootstrap: 10,000 resamples of prompt groups, seed 20261902 (same draws for all quantities)."""
 import json, itertools, numpy as np
@@ -74,5 +74,5 @@ for ri, r in enumerate(("unan", "maj")):
         L.append(f"| {nm} | " + " | ".join(cell) + " |")
     L.append("")
 L += ["Wrong approvals and wrong rejections are changes in rates, so negative is better; balanced accuracy change = minus half the sum of the two changes."]
-open("results/w2_threshold_baseline.md", "w").write("\n".join(L) + "\n"); json.dump(dict(c=c_star, shares=[plain_share, sent_share, thr_share], n=int(comp.sum()), est=out, plain={r: {k: pe[i][k] for k in ("plain_wa", "plain_wr", "plain_bal")} for i, r in enumerate(("unan", "maj"))}), open("results/w2_threshold_baseline.json", "w"), indent=1, default=float)
+open("results/threshold_baseline.md", "w").write("\n".join(L) + "\n"); json.dump(dict(c=c_star, shares=[plain_share, sent_share, thr_share], n=int(comp.sum()), est=out, plain={r: {k: pe[i][k] for k in ("plain_wa", "plain_wr", "plain_bal")} for i, r in enumerate(("unan", "maj"))}), open("results/threshold_baseline.json", "w"), indent=1, default=float)
 print("\n".join(L))

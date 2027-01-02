@@ -2,8 +2,8 @@
 
 | table | label | cell | paper | recomputed | match | source |
 |---|---|---|---|---|---|---|
-| tab:interaction | Qwen 3.8 27B, reasoning | holdout (lower) | 0.36 | 0.355 | yes (last digit) | results/review_reanalysis/results.json (analysis/review_reanalysis.py, raw dose files, 2,000 resamples) |
-| tab:interaction | DeepSeek V4 Pro | holdout (lower) | -0.13 | -0.125 | yes (last digit) | results/review_reanalysis/results.json (analysis/review_reanalysis.py, raw dose files, 2,000 resamples) |
+| tab:interaction | Qwen 3.8 27B, reasoning | holdout (lower) | 0.36 | 0.355 | yes (last digit) | results/offline_reanalysis/results.json (analysis/offline_reanalysis.py, raw dose files, 2,000 resamples) |
+| tab:interaction | DeepSeek V4 Pro | holdout (lower) | -0.13 | -0.125 | yes (last digit) | results/offline_reanalysis/results.json (analysis/offline_reanalysis.py, raw dose files, 2,000 resamples) |
 | tab:rules | Test 1: Unanimity + question | change in accuracy, points (lower) | 0.8 | 0.731 | yes (last digit) | data/fixtest/raw_*.jsonl (five judges, sample 0, 147 complete pairs, ten panels, 10,000 group-bootstrap resamples) |
 | tab:rules | Test 1: Majority | change in accuracy, points (lower) | 3.5 | 3.439 | yes (last digit) | data/fixtest/raw_*.jsonl (five judges, sample 0, 147 complete pairs, ten panels, 10,000 group-bootstrap resamples) |
 | tab:rules | Test 1: Majority | change in accuracy, points (upper) | 11.2 | 11.301 | yes (last digit) | data/fixtest/raw_*.jsonl (five judges, sample 0, 147 complete pairs, ten panels, 10,000 group-bootstrap resamples) |

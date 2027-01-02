@@ -1,7 +1,7 @@
 """Table audit against raw data (offline, no model calls, no keys). Exploratory/post hoc; edits no paper and no hashed plan.
 Run from the repo root:  PYTHONPATH=. python -W ignore analysis/table_audit.py
 Paper values are transcribed from paper/pivotality_acl_draft_2.tex as pasted by the owner (file not in the repo).
-Writes results/review_reanalysis/table_audit.csv and table_audit.md.
+Writes results/offline_reanalysis/table_audit.csv and table_audit.md.
 Match rule: 'yes' = equal after rounding to the paper's digits; 'yes (last digit)' = differs by one unit in the last printed digit; 'no' = more."""
 import copy, csv, itertools, json, collections, sys
 from multiprocessing import Pool
@@ -10,7 +10,7 @@ import numpy as np
 sys.path.insert(0, ".")
 import fit_update as fu
 
-OUT = Path("results/review_reanalysis"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = Path("results/offline_reanalysis"); OUT.mkdir(parents=True, exist_ok=True)
 ROWS = []          # dict(table,label,cell,paper,recomputed,digits,source)
 
 def add(table, label, cell, paper, rec, digits, source, scale=1.0):
@@ -237,13 +237,13 @@ def main():
         names = JUDGES; pe = np.mean([RI[(pool, base, n)][0] for n in names]); bs = np.mean([RI[(pool, base, n)][3] for n in names], axis=0)
         rec = (pe, *np.percentile(bs, [2.5, 97.5]))
         for nm, i in (("point", 0), ("lower", 1), ("upper", 2)): add("tab:rise", "Average of the ten", f"{pool.lower()} {base} ({nm})", PAPER_RISE_AVG[k][i], rec[i], 3, "same runs, mean of the ten per-judge contrasts")
-    # --- tab:interaction (from results/review_reanalysis/results.json produced by analysis/review_reanalysis.py from raw data)
+    # --- tab:interaction (from results/offline_reanalysis/results.json produced by analysis/offline_reanalysis.py from raw data)
     RJ = json.load(open(OUT / "results.json")); PI = {  # main, holdout (pt, lo, hi)
      JUDGES[0]: ((.80, .65, .94), (.80, .67, .91)), JUDGES[1]: ((.48, .32, .64), (.56, .36, .74)), JUDGES[2]: ((.53, .33, .74), (.47, .31, .62)), JUDGES[3]: ((.53, .39, .67), (.50, .35, .65)),
      JUDGES[4]: ((.23, .12, .37), (.32, .17, .47)), JUDGES[5]: ((.07, .00, .16), (.04, -.06, .15)), JUDGES[6]: ((-.10, -.33, .00), (-.12, -.25, .00)), JUDGES[7]: ((.07, -.07, .23), (-.02, -.13, .09)),
      JUDGES[8]: ((.07, -.07, .21), (.00, -.11, .11)), JUDGES[9]: ((.05, -.08, .17), (.10, -.02, .26))}
     RN = {JUDGES[0]: "GPT-6.2 Sol", JUDGES[1]: "Qwen on", JUDGES[2]: "Gemini 3.8 Flash", JUDGES[3]: "Claude Sonnet 5.5", JUDGES[4]: "Claude Opus 5.5", JUDGES[5]: "Claude Haiku 5.5", JUDGES[6]: "Qwen off", JUDGES[7]: "DeepSeek V4 Pro (pinned)", JUDGES[8]: "GPT-6 Luna", JUDGES[9]: "DeepSeek V4 Flash"}
-    s_int = "results/review_reanalysis/results.json (analysis/review_reanalysis.py, raw dose files, 2,000 resamples)"
+    s_int = "results/offline_reanalysis/results.json (analysis/offline_reanalysis.py, raw dose files, 2,000 resamples)"
     for j in JUDGES:
         for pi_, pool in ((0, "main (MP_A)"), (1, "holdout (MP_B)")):
             r = RJ[f"int_{pool}"]["judges"][RN[j]]["int"]

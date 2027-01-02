@@ -1,7 +1,7 @@
-"""W5: Eq. 2 fit over X<=80 for MultiPref (MP_A) Opus and Haiku, voting and judging, plus the X=50 to 80 change over fitted items.
+"""Eq. 2 fit over X<=80 for MultiPref (MP_A) Opus and Haiku, voting and judging, plus the X=50 to 80 change over fitted items.
 Same code as final_a1.py: fit_update.analyse (prompt-group cluster bootstrap, 2,000 resamples, SEED 20261301) for both the all-X and X<=80 fits;
 change 50 to 80 = contrast() copied from final_a1.py (10,000 resamples, seed 20261301). No API calls.
-Run from repo root: python analysis/w5_wx80_opus_haiku.py"""
+Run from repo root: python analysis/wx80_opus_haiku.py"""
 import json, sys
 sys.path.insert(0, ".")
 import numpy as np
@@ -42,5 +42,5 @@ for m, nm in (("opus", "Opus"), ("haiku", "Haiku")):
         chs = f"${sg}{abs(ch['est']):.2f}$ [{f2(ch['lo'])}, {f2(ch['hi'])}]" if ch["est"] else f"0.00 [{f2(ch['lo'])}, {f2(ch['hi'])}]"
         rows.append(f"MP & {nm} & {pr} & {fw(full)} & {fw(sub)} & {chs} \\\\")
         print(rows[-1], f"  (votes all/X<=80: {len(Df['y'])}/{len(D['y'])}, items {ch['n_items']}, bound flags full/sub: {full.get('bound')}/{sub.get('bound')})", flush=True)
-json.dump(out, open("results/w5_wx80_opus_haiku.json", "w"), indent=1, default=float)
-open("results/w5_wx80_opus_haiku.tex", "w").write("\n".join(rows) + "\n")
+json.dump(out, open("results/wx80_opus_haiku.json", "w"), indent=1, default=float)
+open("results/wx80_opus_haiku.tex", "w").write("\n".join(rows) + "\n")
